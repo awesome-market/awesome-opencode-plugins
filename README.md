@@ -27,21 +27,21 @@
 | [**different-ai/openwork**](https://github.com/different-ai/openwork) | 24,663 | Use OpenWork Cloud in OpenCode: sign in once, and your organization's AI… |
 | [**startrail-org/pixelrag**](https://github.com/StarTrail-org/PixelRAG) | 11,253 | Give opencode eyes — screenshot any URL or document with pixelshot and read it… |
 | [**npm/victrid-oh-my-opencode-slim**](https://github.com/alvinunreal/oh-my-opencode-slim) | 10,445 | Lightweight agent orchestration plugin for OpenCode - a slimmed-down fork of… |
-| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 6,829 | Answer me with HTML — an agent skill that answers hard questions with a… |
+| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 6,840 | Answer me with HTML — an agent skill that answers hard questions with a… |
 | [**@plfavreau/opencode-dcp**](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) | 4,559 | Temporary build of @tarquinen/opencode-dcp 3.2.0 with the restart cache fix… |
-| [**devswha/ovis**](https://github.com/devswha/ovis) | 2,326 | Ovis (formerly herdr web UI): free, open-source browser and phone client for… |
+| [**devswha/ovis**](https://github.com/devswha/ovis) | 2,332 | Ovis (formerly herdr web UI): free, open-source browser and phone client for… |
 | [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,499 | oh-my-agent hook bridge for OpenCode and Kilo Code |
 | [**@kimaki/plugin-fallback**](https://github.com/remorses/kimaki) | 1,458 | OpenCode V2 plugin that switches account or model per session on rate limit,… |
-| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 1,217 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
-| [**aimeoa/hanshuang-codex**](https://github.com/aimeoa/hanshuang-codex) | 1,207 | 针对GPT 6.0,workbuddyV4.1flash的破甲实验项目 |
-| [**insane0777/awwwards-mcp**](https://github.com/INSANE0777/Awwwards-mcp) | 1,110 | Free, open-source MCP server that gives AI coding agents (Claude Code, Codex,… |
-| [**agents-universe/agents-universe**](https://github.com/agents-universe/agents-universe) | 1,088 | 不是问答机器人，而是能真正干活的数字分身。共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文… |
+| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 1,235 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
+| [**insane0777/awwwards-mcp**](https://github.com/INSANE0777/Awwwards-mcp) | 1,113 | Free, open-source MCP server that gives AI coding agents (Claude Code, Codex,… |
+| [**agents-universe/agents-universe**](https://github.com/agents-universe/agents-universe) | 1,094 | 不是问答机器人，而是能真正干活的数字分身。共享智能体，共享项目上下文，让项目所有成员一起协同工作。同时智能体会像人一样通过资料或者工作抽象和总结经验到项目上下文… |
 | [**with-pebbly/aseprite-ai-artist**](https://github.com/with-pebbly/aseprite-ai-artist) | 772 | Agent-native control layer for Aseprite. MCP server (2025-11-25 spec, designed… |
 | [**tavily-ai/skills**](https://github.com/tavily-ai/skills) | 498 | Tavily plugin for OpenCode — web search, content extraction, crawling, URL… |
-| [**@jianmu-plugins/opencode-astudio-auth**](https://github.com/magpie-community/plugins) | 416 | AStudio (iFLYTEK Astron Studio) sign-in as an OpenCode/magpie provider: browser… |
-| [**@jianmu-plugins/opencode-atomcode-auth**](https://github.com/magpie-community/plugins) | 416 | AtomCode (AtomGit CodingPlan) for Magpie and OpenCode: browser OAuth or local… |
-| [**@jianmu-plugins/opencode-cline-auth**](https://github.com/magpie-community/plugins) | 416 | Cline (cline.bot) on your own account — usage billing, ClinePass and the free… |
-| [**@jianmu-plugins/opencode-cloudflare-workers-ai-auth**](https://github.com/magpie-community/plugins) | 416 | Cloudflare Workers AI provider plugin for Magpie with template URL and auto… |
+| [**@magpie-community/opencode-agy-tui-auth**](https://github.com/magpie-community/plugins) | 421 | Magpie/OpenCode model provider that runs Antigravity's models through agy's own… |
+| [**@magpie-community/opencode-cursor-auth**](https://github.com/magpie-community/plugins) | 421 | Cursor subscriptions (Pro, Pro+, Ultra, Teams) in OpenCode and magpie, through… |
+| [**@magpie-community/opencode-mimo-auth**](https://github.com/magpie-community/plugins) | 421 | OpenCode provider plugin for Xiaomi MiMo: the MiMo app's Xiaomi-account… |
+| [**@magpie-community/opencode-qoder-auth**](https://github.com/magpie-community/plugins) | 421 | Qoder and QwenWork (千问办公) subscriptions in OpenCode and magpie: qoder.com,… |
+| [**@magpie-community/opencode-zcode-auth**](https://github.com/magpie-community/plugins) | 421 | OpenCode provider plugin: signs in to Z.ai's, Z.ai China's (国内) or BigModel's… |
 <!-- /BOARD:TOP20 -->
 
 ## Boards
