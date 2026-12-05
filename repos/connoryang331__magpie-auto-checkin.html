@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>connoryang331/magpie-auto-checkin · OpenCode Plugins</title>
+<meta name="description" content="签到管家（Auto Check-in，本地维护分支）：把 magpie 里每一个 new-api / sub2api 中转站都签一遍，签到不了的站点逐条说明原因">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="magpie-auto-checkin, connoryang331, connoryang331/magpie-auto-checkin, opencode plugin, plugin rankings, npm downloads, star growth, 插件榜单, 星标增长, models, security, server">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://opencode-plugins.zhuikan.com/repos/connoryang331__magpie-auto-checkin">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="connoryang331/magpie-auto-checkin · OpenCode Plugins">
+<meta property="og:description" content="签到管家（Auto Check-in，本地维护分支）：把 magpie 里每一个 new-api / sub2api 中转站都签一遍，签到不了的站点逐条说明原因">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://opencode-plugins.zhuikan.com/repos/connoryang331__magpie-auto-checkin">
+<meta property="og:image" content="https://opencode-plugins.zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧩</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=b19ce309">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?dd33260e5868eadddf0b42d47764d8cc";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "connoryang331/magpie-auto-checkin", "codeRepository": "https://github.com/connoryang331/magpie-auto-checkin", "url": "https://opencode-plugins.zhuikan.com/repos/connoryang331__magpie-auto-checkin", "description": "签到管家（Auto Check-in，本地维护分支）：把 magpie 里每一个 new-api / sub2api 中转站都签一遍，签到不了的站点逐条说明原因", "author": {"@type": "Organization", "name": "connoryang331", "url": "https://github.com/connoryang331"}, "isAccessibleForFree": true, "additionalType": "OpenCode plugin", "dateCreated": "2026-12-03", "license": "https://spdx.org/licenses/MIT.html", "keywords": "models,security,server"}</script>
+</head>
+<body data-repo="connoryang331/magpie-auto-checkin" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:var(--accent);stop-opacity:.28"/>
+      <stop offset="100%" style="stop-color:var(--accent);stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" style="stop-color:var(--text-dim)"/>
+      <stop offset="100%" style="stop-color:var(--accent)"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="../" class="brand-home" aria-label="OpenCode Plugins">
+              <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect x="6" y="6" width="36" height="36" rx="9" stroke="url(#sparkStroke)" stroke-width="2.5"/>
+        <polyline points="13,32 21,24 27,28 35,16" stroke="url(#sparkStroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="35" cy="16" r="3" style="fill:var(--accent)"/>
+      </svg>
+      </a>
+      <div>
+        <a href="../" class="brand-home"><h1>OpenCode <span class="grad-text">Plugins</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="../" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/awesome-opencode-plugins" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="../">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">connoryang331/magpie-auto-checkin</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="connoryang331__magpie-auto-checkin"><img class="rp-side-av" src="https://github.com/connoryang331.png?s=300" width="300" height="300" alt="connoryang331 avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">magpie-auto-checkin</div>
+      <a class="rp-side-owner" href="https://github.com/connoryang331">connoryang331</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/connoryang331">connoryang331</a>
+        <span class="rp-sep">/</span><span class="rp-name">magpie-auto-checkin</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">签到管家（Auto Check-in，本地维护分支）：把 magpie 里每一个 new-api / sub2api 中转站都签一遍，签到不了的站点逐条说明原因</p>
+    <div class="rp-statrow"><span class="rp-stat" title="downloads30d">↓ <b>283</b></span><span class="rp-stat" title="downloads_month">↧ <b>283</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="../tags/models">models</a><a class="rp-topic" href="../tags/security">security</a><a class="rp-topic" href="../tags/server">server</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit rp-verif-unverified"><span class="i18n-zh">还没验</span><span class="i18n-en">Not verified yet</span></span><span class="rp-meta-bit">plugin</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-12-03</span></div>
+    <div class="rp-foot-row"><div class="rp-same"><div class="rp-same-label">同作者插件</div><div class="rp-same-row"><a class="rp-same-link" href="connoryang331__magpie-workbuddy-growth"><img class="rp-same-av" src="https://github.com/connoryang331.png" alt="" loading="lazy">magpie-workbuddy-growth</a></div></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/connoryang331/magpie-auto-checkin">npm ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">1.0.0</span><a class="rp-dl-a" href="https://www.npmjs.com/package/magpie-auto-checkin/v/1.0.0">1.0.0 ↓</a><span class="rp-dl-ver">1.0.0</span><span class="rp-dl-date">2026-12-03</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">283</div><div class="rp-metric-label">downloads30d</div></div><div class="rp-metric"><div class="rp-metric-num">283</div><div class="rp-metric-label">downloads_month</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">forks</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">签到管家（Auto Check-in）
+
+magpie 插件：把你在 magpie 里配置过的 new-api / sub2api 中转站每天自动签到一遍。
+一个账号 = 一个站点，签不了的会逐条说清原因。
+
+ 装
+
+sh
+magpie plugin add github:connoryang331/magpie-auto-checkin
+
+
+或者把仓库克隆下来，用本地路径装：
+
+sh
+magpie plugin add /path/to/magpie-auto-checkin
+
+
+装好后在 magpie 的 Providers 里会多出一个「签到管家」，每个站点的账号都挂在它下面。
+
+ 这个仓库是本地维护分支。 上游 CallMeKingsley97/magpie-api-auto-checkin
+ 已改名为 magpie-retry（现在是另一套网关熔断插件），签到管家的代码只剩在
+ 历史提交 c197417 里。本仓库以那份代码为基线，继续在本地维护，主要差异：
+
+ - 新增 OmniAI（sub.omniai.cc） 适配：状态 /api/checkin/status、签到
+   POST /api/checkin，重复签到回 409「今日已签到」按 done 处理。
+ - 包名改为 magpie-auto-checkin，插件内部 id 仍是 auto-checkin，
+   已有的账号与签到记录原样接着用。
+
+ 用
+
+ 1. 一键导入（推荐先做）
+
+你已经在 magpie 里配过的站点，凭据（那条 provider 的 key）直接拿来用：
+
+ 对 agent 说：“把没导入的站点导入签到管家”，或者让它调用 magpie-api-auto-checkin_manage_checkin，action=import。
+
+导入时会顺手认站点类型：能认出来的会记下是 new-api 还是 sub2api；认不出来的也会导进来，等第一次签到再认。
+
+ 2. 手动加站点
+
+Providers → 签到管家 → 「登录」里有三种方式：
+
+| 方式 | 用到什么时候 |
+| --- | --- |
+| new-api 访问令牌 | new-api 站点。去站点的「设置 → 访问令牌」建一个，这个令牌长期有效，签到不会失效 |
+| sub2api 邮箱密码 | sub2api 站点。插件会登录并把邮箱密码留在账号里，令牌过期时自动重新登录 |
+| sub2api 登录令牌 | 不想存密码时：从浏览器里复制登录后的 access token 填进来 |
+
+ 3. 打开每日自动签到（重要）
+
+magpie 对插件自己的签到默认是关的，要手动开一次，之后才会每天自动跑：
+
+ Settings → Usage → 「Plugins」标签 → 找到「签到管家 · Daily check-in」→ 打开。
+
+这个开关只有在你至少加了一个站点之后才会出现。 magpie 在插件一个账号都没有时，
+会把整个「Plugins」标签藏起来（pluginCheckinProviders() 要求 len(accounts)  0），
+所以「找不到签到管家」通常意味着还没加站点，不是插件没装上。
+
+打开后 magpie 每天给每个账号签一次（按北京时间算日界）；当天失败的话，晚些还会再试一次。
+
+不想开自动也行，随时手动签：
+
+sh
+magpie accounts checkin
+
+
+或让 agent 调 magpie-api-auto-checkin_manage_checkin，action=checkin。结果在：
+
+- Usage 卡片（每个账号显示站点、类型、余额、今天签没签、拿了多少）
+- Settings → Usage（每个账号最近一次签到结果）
+- magpie accounts checkin 的输出
+
+ 结果怎么看
+
+每次签到都是这几种结果之一，说人话：
+
+| 当天的签到结果 | 三种地方都看得到，说法一致 |
+| --- | --- |
+| Usage 卡片 | magpie 在账号卡片下面画一行：已签 / 已签 +N / 未开始 / 无资格 / 要验证码 / 失败（带原因） |
+| Settings → Usage → Plugins | 每个账号最近一次签到结果 |
+| magpie accounts checkin | 逐条打印，结尾一行汇总 |
+
+卡片本身只放站点类型、账号和余额，不再把签到细节堆成一句话；签到结果交给 magpie 自己的签到行，两边不会重复，也不会互相矛盾。卡片右上角的「Auto check-in」开关就是每日自动签到，和 Settings → Usage 里那个是同一个。
+
+ 结果怎么看
+
+每次签到都是这几种结果之一，说人话：
+
+| 结果 | 意思 | 你要做什么 |
+| --- | --- | --- |
+| 签到成功 | 拿到了奖励（magpie 会显示 +N） | 不用管 |
+| 今日已签到 | 今天早签过了，不重复领 | 不用管 |
+| 没开启签到 | 站点管理员把签到功能关了 | 等站长开，或者不用管 |
+| 无资格 | 站点说这个账号暂时不能签（门槛没到、被封了之类） | 看提示里的原因 |
+| 要人机验证 | 站点开了 Turnstile 之类，插件不破解验证码 | 到站点网页手动签一次 |
+| 失败 | 见下面的具体原因 | 见下 |
+
+失败的常见原因，插件会直接写清：
+
+- 连不上：站点挂了、域名解析不了、CDN 拦了
+- 没适配：这个站点不是 new-api/sub2api，或者签到接口没有见过
+- 令牌失效：new-api 去「设置 → 访问令牌」重新建一个；sub2api 重新登录
+- 限流：稍后自动重试
+
+ 支持的站点
+
+ new-api 及其分支
+
+| 分支 | 签到接口 | 怎么认出来 |
+| --- | --- | --- |
+| new-api（官方） | POST /api/user/checkin，状态 GET /api/user/checkin?month=YYYY-MM | /api/status 里有 checkin_enabled |
+| Veloera | POST /api/user/check_in，状态 GET /api/user/check_in_status | /api/status 里有 check_in_enabled |
+| Rix API 等 | 同官方 | /api/status 里有 enable_checkin |
+| WONG 公益站 等 | 同官方，状态里用 checked_in 表示今天签过 | 命中官方接口的报文形状 |
+
+认证统一用访问令牌（长期有效）。
+
+ sub2api 及其分支
+
+登录方式都一样（/api/v1/auth/login），签到接口各有各的路径和字段：
+
+| 分支 | 状态接口 | 签到接口 |
+| --- | --- | --- |
+| Sub2API Pro | /api/v1/redeem/checkin/status | /api/v1/redeem/c</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/connoryang331/magpie-auto-checkin/releases"><b>1.0.0</b> <span class="rp-rel-tag">1.0.0</span> <span class="rp-item-extra">2026-12-03</span></a></section>
+
+<p class="rp-meta">Snapshot: 2026-12-05T11:21:52Z · Data license Apache-2.0 ·
+<a href="../data/repos/connoryang331__magpie-auto-checkin.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=b19ce309"></script>
+<script src="../assets/vendor/purify.min.js?v=b19ce309"></script>
+<script src="../assets/vendor/qrcode.min.js?v=b19ce309"></script>
+<script src="../assets/common.js?v=b19ce309"></script>
+<script src="../assets/repo.js?v=b19ce309"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>OpenCode Plugins</title>
+  <link href="https://opencode-plugins.zhuikan.com/feed.xml" rel="self"/>
+  <link href="https://opencode-plugins.zhuikan.com/"/>
+  <id>https://opencode-plugins.zhuikan.com/feed.xml</id>
+  <updated>2026-12-05T11:21:52Z</updated>
+  <entry>
+    <title>[首登] npm/opencode-mesh +3★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__opencode-mesh"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__opencode-mesh</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>A free plugin that enables agent-to-agent native communication between any OpenCode sessions.</summary>
+  </entry>
+  <entry>
+    <title>[首登] c-d-cc/reap +2★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/c-d-cc__reap"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/c-d-cc__reap</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Recursive Evolutionary Autonomous Pipeline — AI and humans evolve software across generations</summary>
+  </entry>
+  <entry>
+    <title>[首登] mpsuesser/enfect +2★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/mpsuesser__enfect"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/mpsuesser__enfect</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Effect v4 guidance, skills, and post-write pattern checks for OpenCode</summary>
+  </entry>
+  <entry>
+    <title>[首登] zeitword/zeitword +1★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/zeitword__zeitword"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/zeitword__zeitword</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+  </entry>
+  <entry>
+    <title>[首登] silo-code/silo +1★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/silo-code__silo"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/silo-code__silo</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Silo — for developers juggling coding agents across many projects. Every workspace alive at once, switch instantly. 100% open source, free forever.</summary>
+  </entry>
+  <entry>
+    <title>[首登] nrwl/polygraph-skills +1★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/nrwl__polygraph-skills"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/nrwl__polygraph-skills</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>AI agent skills and subagents for Polygraph sessions, repository context, and coordination</summary>
+  </entry>
+  <entry>
+    <title>[首登] @magpie-community/opencode-agy-tui-auth</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@magpie-community__opencode-agy-tui-auth"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@magpie-community__opencode-agy-tui-auth</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Magpie/OpenCode model provider that runs Antigravity&#x27;s models through agy&#x27;s own interactive mode: each request is typed into the real agy TUI and its answer streamed from agy&#x27;s own conversation store as the model writes it</summary>
+  </entry>
+  <entry>
+    <title>[首登] aidotnet/octopus</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/aidotnet__octopus"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/aidotnet__octopus</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Open-Source Agentic Development Environment (ADE) &amp; Native AI Coding Workbench — 61 coding agents (Claude Code, Codex, Gemini, OpenCode), ACP GUI, Git worktrees, sandboxes, SSH tunnels &amp; E2E encrypted mobile remote control. Built with .NET 11 + Avalonia + NativeAOT.</summary>
+  </entry>
+  <entry>
+    <title>[首登] dabinbinah/magpie-aws-quick-bridge</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/dabinbinah__magpie-aws-quick-bridge"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/dabinbinah__magpie-aws-quick-bridge</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>AWS Quick (Amazon Quick / QuickWork) for Claude Code, Codex and OpenCode. Works with both Magpie (provider plugin) and CC Switch (local API). 同时支持 Magpie 与 CC Switch。</summary>
+  </entry>
+  <entry>
+    <title>[首登] netanelavr/clalit-mcp</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/netanelavr__clalit-mcp"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/netanelavr__clalit-mcp</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>CLI/MCP for your own Clalit (כללית) labs, prescriptions, and lab orders. Login on your machine, read-only.</summary>
+  </entry>
+  <entry>
+    <title>[首登] shalomobongo/codex-imagegen-mcp</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/shalomobongo__codex-imagegen-mcp"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/shalomobongo__codex-imagegen-mcp</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>MCP server + Agent Skill that brings OpenAI Codex&#x27;s image generation to your coding tools, with a one-command installer for opencode, Claude Code, Codex, Cursor, VS Code, Gemini CLI and 20 more. Runs on your ChatGPT plan with no API key.</summary>
+  </entry>
+  <entry>
+    <title>[首登] stackguardian/stackguardian-mcp</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/stackguardian__stackguardian-mcp"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/stackguardian__stackguardian-mcp</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Connect your coding agents to StackGuardian: installs the StackGuardian MCP server and skills into Claude Code, Codex, Cursor, VS Code, Gemini CLI, OpenCode and more with a single command.</summary>
+  </entry>
+  <entry>
+    <title>[首登] 8perezm/esuyo-opencode-session</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/8perezm__esuyo-opencode-session"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/8perezm__esuyo-opencode-session</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>OpenCode TUI sidebar showing token usage across a session and its subagents, plus live TPS/AVG/TTFT/GAP throughput in the prompt footer with optional JSONL stats logging.</summary>
+  </entry>
+  <entry>
+    <title>[首登] @akinet/akidevrule</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@akinet__akidevrule"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@akinet__akidevrule</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Aki&#x27;s shared rule corpus + Agent Skills for Claude Code, Gemini/Antigravity, Codex, Kiro, Grok, Cursor and OpenCode — install and update with one command.</summary>
+  </entry>
+  <entry>
+    <title>[首登] albertarakelyan/build-to-learn</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/albertarakelyan__build-to-learn"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/albertarakelyan__build-to-learn</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Claude Code plugin and agent skill (Codex, opencode): learn any stack by building a tiny app end to end, then turn every problem you hit into a short README, detailed dev docs and a reusable template.</summary>
+  </entry>
+  <entry>
+    <title>[日增] dietrichgebert/ponytail +5,090★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/dietrichgebert__ponytail"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/dietrichgebert__ponytail</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Lazy senior dev mode for AI agents. The best code is the code you never wrote.</summary>
+  </entry>
+  <entry>
+    <title>[日增] obra/superpowers +4,992★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/obra__superpowers"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/obra__superpowers</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Superpowers plugin for OpenCode.ai - Complete software development workflow with composable skills</summary>
+  </entry>
+  <entry>
+    <title>[日增] citrolabs/ego-lite +1,562★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/citrolabs__ego-lite"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/citrolabs__ego-lite</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Portable ego-browser Skill for AI agent hosts</summary>
+  </entry>
+  <entry>
+    <title>[日增] @omniroute/opencode-plugin-v2 +1,552★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@omniroute__opencode-plugin-v2"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@omniroute__opencode-plugin-v2</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>OmniRoute OpenCode plugin (v2 Promise API): catalog transform with models, combos, enrichment, and naming.</summary>
+  </entry>
+  <entry>
+    <title>[日增] diegosouzapw/omniroute +1,552★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/diegosouzapw__omniroute"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/diegosouzapw__omniroute</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>OpenCode plugin for the OmniRoute AI Gateway. Drives dynamic model discovery, /connect auth flow, and multi-instance OmniRoute providers via the official @opencode-ai/plugin contract.</summary>
+  </entry>
+  <entry>
+    <title>[日增] upstash/context7 +331★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/upstash__context7"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/upstash__context7</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Official Context7 plugin for OpenCode — wires up the Context7 MCP server and a documentation skill</summary>
+  </entry>
+  <entry>
+    <title>[日增] npm/openviking-opencode +321★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__openviking-opencode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__openviking-opencode</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>OpenCode plugin for OpenViking — injects indexed repo context into the AI assistant and auto-installs the openviking skill</summary>
+  </entry>
+  <entry>
+    <title>[日增] npm/omo-stable +184★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__omo-stable"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__omo-stable</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>The Best AI Agent Harness - Batteries-Included OpenCode Plugin with Multi-Model Orchestration, Parallel Background Agents, and Crafted LSP/AST Tools</summary>
+  </entry>
+  <entry>
+    <title>[日增] @sjawhar/oh-my-opencode +179★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@sjawhar__oh-my-opencode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@sjawhar__oh-my-opencode</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>The Best AI Agent Harness - Batteries-Included OpenCode Plugin with Multi-Model Orchestration, Parallel Background Agents, and Crafted LSP/AST Tools</summary>
+  </entry>
+  <entry>
+    <title>[日增] code-yeongyu/oh-my-opencode +179★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/code-yeongyu__oh-my-opencode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/code-yeongyu__oh-my-opencode</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>The Best AI Agent Harness - Batteries-Included OpenCode Plugin with Multi-Model Orchestration, Parallel Background Agents, and Crafted LSP/AST Tools</summary>
+  </entry>
+  <entry>
+    <title>[日增] npm/oh-my-opencode-kikokikok +179★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__oh-my-opencode-kikokikok"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__oh-my-opencode-kikokikok</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>OpenCode plugin - custom agents (oracle, librarian) and enhanced features</summary>
+  </entry>
+  <entry>
+    <title>[日增] getpaseo/paseo +177★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/getpaseo__paseo"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/getpaseo__paseo</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Orchestrate multiple coding agents from desktop and mobile</summary>
+  </entry>
+  <entry>
+    <title>[日增] @magpie-community/opencode-workbuddy-auth +162★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@magpie-community__opencode-workbuddy-auth"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@magpie-community__opencode-workbuddy-auth</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>OpenCode provider plugins for WorkBuddy&#x27;s plans: WorkBuddy (CodeBuddy, copilot.tencent.com) and WorkBuddy AI (www.workbuddy.ai)</summary>
+  </entry>
+  <entry>
+    <title>[日增] happier-dev/happier +155★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/happier-dev__happier"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/happier-dev__happier</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>Web, Desktop &amp; Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted</summary>
+  </entry>
+  <entry>
+    <title>[日增] guillaumemeyer/watermarks-remover +115★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/guillaumemeyer__watermarks-remover"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/guillaumemeyer__watermarks-remover</id>
+    <updated>2026-12-05T11:21:52Z</updated>
+    <summary>A privacy-first app that strips AI watermarks from content you own.</summary>
+  </entry>
+</feed>
