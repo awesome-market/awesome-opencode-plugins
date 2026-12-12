@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>OpenCode Plugins</title>
+  <link href="https://opencode-plugins.zhuikan.com/feed.xml" rel="self"/>
+  <link href="https://opencode-plugins.zhuikan.com/"/>
+  <id>https://opencode-plugins.zhuikan.com/feed.xml</id>
+  <updated>2026-12-12T17:33:52Z</updated>
+  <entry>
+    <title>[首登] tuist/tuist</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/tuist__tuist"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/tuist__tuist</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Run OpenCode&#x27;s coding tools in Tuist sandboxes on Linux and macOS</summary>
+  </entry>
+  <entry>
+    <title>[首登] @farcyse/plugin-judol-harvest</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@farcyse__plugin-judol-harvest"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@farcyse__plugin-judol-harvest</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Hackathon 303 Berantas Web Ilegal di Indo (IMPHNEN): seed-domain dossiers with claims.json, a 40-item score simulator, read-only recon, cluster validation, payment-rail extraction, deep open-path probing, and a PDF writer that guarantees a text layer</summary>
+  </entry>
+  <entry>
+    <title>[首登] davymassoneto/opencode-overseer</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/davymassoneto__opencode-overseer"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/davymassoneto__opencode-overseer</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>OpenCode v2 server plugin: timely evidence to the delegating agent that a child call keeps blocking it or that the delegated work drifted from the objective</summary>
+  </entry>
+  <entry>
+    <title>[首登] npm/opencode-skill-registry</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__opencode-skill-registry"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__opencode-skill-registry</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>OpenCode plugin that generates a lightweight per-project index of skills and convention files.</summary>
+  </entry>
+  <entry>
+    <title>[日增] dietrichgebert/ponytail +1,009★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/dietrichgebert__ponytail"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/dietrichgebert__ponytail</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Lazy senior dev mode for AI agents. The best code is the code you never wrote.</summary>
+  </entry>
+  <entry>
+    <title>[日增] npm/context-mode +859★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__context-mode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__context-mode</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Context window saver for 11 coding agents. Local and free: sandboxed code execution, FTS5 search, session continuity.</summary>
+  </entry>
+  <entry>
+    <title>[日增] mksglu/context-mode +644★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/mksglu__context-mode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/mksglu__context-mode</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</summary>
+  </entry>
+  <entry>
+    <title>[日增] npm/oh-my-opencode-slim +62★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__oh-my-opencode-slim"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__oh-my-opencode-slim</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Lightweight agent orchestration plugin for OpenCode - a slimmed-down fork of oh-my-opencode</summary>
+  </entry>
+  <entry>
+    <title>[日增] oakimov/cursor-opencode-provider +62★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/oakimov__cursor-opencode-provider"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/oakimov__cursor-opencode-provider</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Use Cursor subscription models from OpenCode via Cursor&#x27;s Connect-RPC agent protocol</summary>
+  </entry>
+  <entry>
+    <title>[日增] getpaseo/paseo +53★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/getpaseo__paseo"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/getpaseo__paseo</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Orchestrate multiple coding agents from desktop and mobile</summary>
+  </entry>
+  <entry>
+    <title>[日增] @magpie-community/opencode-mimo-auth +36★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@magpie-community__opencode-mimo-auth"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@magpie-community__opencode-mimo-auth</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>OpenCode provider plugin for Xiaomi MiMo: the MiMo app&#x27;s Xiaomi-account sign-in, MiMo Pro and MiMo Flash</summary>
+  </entry>
+  <entry>
+    <title>[日增] guillaumemeyer/watermarks-remover +35★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/guillaumemeyer__watermarks-remover"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/guillaumemeyer__watermarks-remover</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>A privacy-first app that strips AI watermarks from content you own.</summary>
+  </entry>
+  <entry>
+    <title>[日增] @magpie-community/opencode-zcode-auth +34★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@magpie-community__opencode-zcode-auth"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@magpie-community__opencode-zcode-auth</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>OpenCode provider plugin: signs in to Z.ai&#x27;s, Z.ai China&#x27;s (国内) or BigModel&#x27;s (智谱) GLM Coding Plan as ZCode does, including team seats and ZCode&#x27;s Start Plan, and claims its gift plans daily</summary>
+  </entry>
+  <entry>
+    <title>[日增] vshulcz/deja-vu +30★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/vshulcz__deja-vu"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/vshulcz__deja-vu</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>deja-vu MCP memory and session history search for OpenCode across fifty-two other coding agents (Claude Code, Codex, Cursor, Gemini CLI, OpenClaw) — local index, no LLM.</summary>
+  </entry>
+  <entry>
+    <title>[日增] javis603/token-monitor +26★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/javis603__token-monitor"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/javis603__token-monitor</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Local-first desktop widget for tracking token usage, costs, limits, and session activity across 48+ AI coding tools—including Claude Code, Codex, Cursor, OpenCode, OpenClaw, and more—with multi-device sync.</summary>
+  </entry>
+  <entry>
+    <title>[日增] wiltodelta/remove-ai-watermarks +23★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/wiltodelta__remove-ai-watermarks"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/wiltodelta__remove-ai-watermarks</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Remove visible and invisible AI watermarks from images and video, and AI provenance metadata from images, video, and audio. Python library, CLI, and agent skill for SynthID, C2PA, EXIF, IPTC, XMP, and common generative-AI marks.</summary>
+  </entry>
+  <entry>
+    <title>[日增] jazzenchen/agent-hud-open +21★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/jazzenchen__agent-hud-open"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/jazzenchen__agent-hud-open</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On your screen, phone and watch.</summary>
+  </entry>
+  <entry>
+    <title>[日增] michael-denyer/pstack-claude +20★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/michael-denyer__pstack-claude"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/michael-denyer__pstack-claude</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto&#x27;s pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.</summary>
+  </entry>
+  <entry>
+    <title>[日增] o0000-code/paper-search-pro +20★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/o0000-code__paper-search-pro"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/o0000-code__paper-search-pro</id>
+    <updated>2026-12-12T17:33:52Z</updated>
+    <summary>Academic literature discovery as a Skill — Claude Code · Codex · any agent that loads SKILL.md. Five sources · four tiers · single-file Shadcn report.</summary>
+  </entry>
+</feed>
