@@ -26,15 +26,15 @@
 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | 27,421 | Portable ego-browser Skill for AI agent hosts |
 | [**different-ai/openwork**](https://github.com/different-ai/openwork) | 24,737 | Use OpenWork Cloud in OpenCode: sign in once, and your organization's AI… |
 | [**npm/victrid-oh-my-opencode-slim**](https://github.com/alvinunreal/oh-my-opencode-slim) | 10,510 | Lightweight agent orchestration plugin for OpenCode - a slimmed-down fork of… |
-| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 6,941 | Answer me with HTML — an agent skill that answers hard questions with a… |
+| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 6,946 | Answer me with HTML — an agent skill that answers hard questions with a… |
 | [**tuist/tuist**](https://github.com/tuist/tuist) | 5,881 | Run OpenCode's coding tools in Tuist sandboxes on Linux and macOS |
 | [**@plfavreau/opencode-dcp**](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) | 4,582 | Temporary build of @tarquinen/opencode-dcp 3.2.0 with the restart cache fix… |
 | [**devswha/ovis**](https://github.com/devswha/ovis) | 2,332 | Ovis (formerly herdr web UI): free, open-source browser and phone client for… |
 | [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,504 | oh-my-agent hook bridge for OpenCode and Kilo Code |
 | [**@kimaki/plugin-fallback**](https://github.com/remorses/kimaki) | 1,461 | OpenCode V2 plugin that switches account or model per session on rate limit,… |
 | [**@kimaki/plugin-grok-bot**](https://github.com/remorses/kimaki) | 1,461 | OpenCode V2 plugin that adds Grok Bot as a provider: every bot is a model,… |
-| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 1,404 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
-| [**insane0777/awwwards-mcp**](https://github.com/INSANE0777/Awwwards-mcp) | 1,192 | Free, open-source MCP server that gives AI coding agents (Claude Code, Codex,… |
+| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 1,409 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
+| [**insane0777/awwwards-mcp**](https://github.com/INSANE0777/Awwwards-mcp) | 1,196 | Free, open-source MCP server that gives AI coding agents (Claude Code, Codex,… |
 | [**tavily-ai/skills**](https://github.com/tavily-ai/skills) | 500 | Tavily plugin for OpenCode — web search, content extraction, crawling, URL… |
 | [**@magpie-community/opencode-agy-tui-auth**](https://github.com/magpie-community/plugins) | 457 | Magpie/OpenCode model provider that runs Antigravity's models through agy's own… |
 | [**@magpie-community/opencode-mimo-auth**](https://github.com/magpie-community/plugins) | 457 | OpenCode provider plugin for Xiaomi MiMo: the MiMo app's Xiaomi-account… |
