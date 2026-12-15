@@ -1,0 +1,297 @@
+# not-oh-my-opencode
+
+A harness on a harness, built for OpenCode v2, that works.
+
+[![skills.sh](https://img.shields.io/badge/skills.sh-6_skills-blue)](https://skills.sh/vasilvestre/not-oh-my-opencode)
+
+Each plugin lives in its own repository, linked here as a Git submodule under `plugins/`. Every one publishes alone on npm. `install.mjs` links the submodules into your OpenCode config directory, so you can run the latest code without waiting for a release.
+
+The script writes only inside your config directory. It never edits `opencode.jsonc`, and it replaces one of your own agents only when you say yes.
+
+## Why the name
+
+[oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) (formerly `oh-my-opencode`) is a large plugin that wraps OpenCode. It ships 11 agents, 54 hooks, a Rust binary for comment checking, and a 53 MB platform package.
+
+This project takes the opposite route: small, separate bricks, each one readable in a single sitting. No binary. No install script that rewrites your config. No telemetry.
+
+The philosophy differs, so the name differs.
+
+We still share its [manifesto](https://github.com/code-yeongyu/oh-my-openagent/blob/dev/docs/manifesto.md): human intervention is a failure signal, agent code must be indistinguishable from a senior engineer's, and the human states intent while the agent handles the rest. This project disagrees on the delivery, not on the goal.
+
+## The bricks
+
+### Plugins
+
+Each is an npm package you add to `plugins` in `opencode.jsonc`.
+
+| Package | What it does | State |
+| --- | --- | --- |
+| [`@vasilvestre/opencode-plain-style`](https://github.com/vasilvestre/opencode-plain-style) | Injects a plain-language rulebook into every system prompt | published |
+| [`@vasilvestre/opencode-dream-memory`](https://github.com/vasilvestre/opencode-dream-memory) | Injects shared and per-project memory that survives compaction | published |
+| [`@vasilvestre/opencode-comment-checker`](https://github.com/vasilvestre/opencode-comment-checker) | Flags comments that add nothing after an edit | published |
+| [`@vasilvestre/opencode-hashline-edit`](https://github.com/vasilvestre/opencode-hashline-edit) | `LINE#ID` anchors that reject stale edits | published |
+| [`@vasilvestre/opencode-tool-guard`](https://github.com/vasilvestre/opencode-tool-guard) | Escalates `rm -rf`, `git push --force`, `DROP TABLE` and `chmod 777` from allow to ask | published |
+| [`@vasilvestre/opencode-todo-enforcer`](https://github.com/vasilvestre/opencode-todo-enforcer) | Resumes an idle session while its todos are still open | published |
+| [`@vasilvestre/opencode-background-resumer`](https://github.com/vasilvestre/opencode-background-resumer) | Legacy background-subagent resumer for OpenCode older than v2.4 | deprecated on v2.4+ |
+| [`@vasilvestre/opencode-provider-tuning`](https://github.com/vasilvestre/opencode-provider-tuning) | Longer wait on a rate limit, capped auxiliary tokens, optional local titles | published |
+| [`@vasilvestre/opencode-agent-presets`](https://github.com/vasilvestre/opencode-agent-presets) | Per-agent model presets from one JSON file, switched with `/preset` | published |
+| [`@vasilvestre/opencode-lsp-suggest`](https://github.com/vasilvestre/opencode-lsp-suggest) | Tells the agent when a language server is missing, quiet when OpenCode already runs one | published |
+| [`@vasilvestre/opencode-lsp`](https://github.com/vasilvestre/opencode-lsp) | PHP, Twig, Python, Rust and Go diagnostics, plus PHP definition, references and hover, from real language servers | published |
+| [`@vasilvestre/opencode-shell-guard`](https://github.com/vasilvestre/opencode-shell-guard) | Rewrites `grep` to `rg`, refuses `sed -i`, moves `cd` to the cwd, stops a command repeated four times | published |
+| [`@vasilvestre/opencode-mcp-lazy`](https://github.com/vasilvestre/opencode-mcp-lazy) | Keeps heavy MCP servers disconnected until the model asks for one | published |
+
+### Agents, commands, instructions, skills
+
+These are files, not packages. OpenCode reads them from your config directory, so copy the ones you want.
+
+```
+agents/        12 agents (orchestrator, explore, librarian, reviewer, ...)
+commands/      6 slash commands
+instructions/  7 instruction files (secrets, remote SSH, workspace hygiene, tool routing, Atlassian, git, measuring)
+skills/        6 skills, each a directory with a SKILL.md
+```
+
+The skills are forks of the ones in `oh-my-openagent`, rewritten for OpenCode v2
+and tested here. See [skills/README.md](skills/README.md) for the tool mapping.
+
+They install through the [skills.sh](https://skills.sh/vasilvestre/not-oh-my-opencode)
+CLI, not through `install.mjs`, so one command serves OpenCode, Claude Code,
+Codex and the rest:
+
+```sh
+npx skills add vasilvestre/not-oh-my-opencode -g -a opencode --skill "*"
+npx skills check    # list what moved upstream
+npx skills update   # apply it
+```
+
+The same content is published as one page at
+<https://vasilvestre.github.io/not-oh-my-opencode/>. It is generated from this
+repository by `site/build.mjs`, so it cannot fall behind.
+
+## Install the plugins from npm
+
+Every plugin is published on npm.
+Add one package to your global config:
+
+```sh
+opencode plugin add @vasilvestre/opencode-plain-style
+```
+
+For the set this repository runs, put these in `opencode.jsonc`:
+
+```jsonc
+{
+  "plugins": [
+    "@vasilvestre/opencode-plain-style",
+    "@vasilvestre/opencode-dream-memory",
+    "@vasilvestre/opencode-comment-checker",
+    "@vasilvestre/opencode-tool-guard",
+    "@vasilvestre/opencode-todo-enforcer",
+    "@vasilvestre/opencode-provider-tuning",
+    "@vasilvestre/opencode-lsp",
+    "@vasilvestre/opencode-shell-guard",
+    {
+      "package": "@vasilvestre/opencode-mcp-lazy",
+      "options": { "defer": "all" }
+    }
+  ]
+}
+```
+
+The table above lists every package, including `opencode-hashline-edit` and
+`opencode-lsp-suggest`, and the options each one takes. `opencode-background-resumer`
+is deprecated on OpenCode v2.4 or later.
+
+### Or load all twelve with the harness
+
+One package mounts the twelve current plugins, with a disable list and
+per-plugin options:
+
+```sh
+opencode plugin add @vasilvestre/opencode-harness
+```
+
+```jsonc
+{
+  "plugins": [
+    {
+      "package": "@vasilvestre/opencode-harness",
+      "options": {
+        "log": true,
+        "disabled": [],
+        "plugins": { "mcp-lazy": { "defer": "all" } }
+      }
+    }
+  ]
+}
+```
+
+See [harness/README.md](harness/README.md) for the plugin names, options and
+conflicts. Remove the individual plugin entries when you use the harness.
+
+### Measure what the plugins do
+
+With `"log": true` on the harness or a plugin, each plugin appends its events to
+`~/.local/share/opencode/plugin-metrics.jsonl` through the shared
+`@vasilvestre/opencode-plugin-kit`. One script reads them:
+
+```sh
+node measure.mjs --days 7
+node measure.mjs --days 7 --lint ../opencode-lint/out/report.json
+```
+
+The [plugins README](plugins/README.md#measure-the-plugins) explains the output.
+
+## Install from this repository
+
+Clone the repository when you also want the agents, commands and instruction
+files, or when you want to run the plugins from source.
+
+Requirements: Node.js 20 or later, Git, and an OpenCode config directory.
+
+```sh
+git clone --recurse-submodules https://github.com/vasilvestre/not-oh-my-opencode.git
+cd not-oh-my-opencode
+node install.mjs
+```
+
+The script does two things:
+
+1. It links each non-deprecated submodule into `~/.config/opencode/plugins/`.
+2. It prints the `plugins` and `instructions` lines to add to your config, the `cp` commands for agents and commands, and the `npx skills add` command for skills.
+
+Options:
+
+```sh
+node install.mjs --interactive             # choose plugins, agents and commands one by one
+node install.mjs --dry-run                 # show what it would link, change nothing
+node install.mjs --config /path/to/opencode  # use another config directory
+```
+
+With `--interactive`, the script prints each description and asks a yes/no
+question. When a file already exists and differs, it shows a `git diff` and asks
+before overwriting. `--force` skips those questions. A piped stdin is refused,
+so `node install.mjs --interactive < answers.txt` does not answer for you.
+
+Already cloned without submodules? Run `git submodule update --init --recursive`.
+
+## Install the files
+
+`install.mjs` prints these commands. They copy agents, commands, and
+instructions into your OpenCode config directory. Copy only what you want.
+
+```bash
+mkdir -p ~/.config/opencode/{agents,commands,instructions}
+cp agents/[!R]*.md ~/.config/opencode/agents/
+cp commands/[!R]*.md ~/.config/opencode/commands/
+cp instructions/[!R]*.md ~/.config/opencode/instructions/
+```
+
+Each folder has its own README with the details:
+
+| Folder | README |
+| --- | --- |
+| `agents/` | [agents/README.md](agents/README.md) |
+| `commands/` | [commands/README.md](commands/README.md) |
+| `instructions/` | [instructions/README.md](instructions/README.md) |
+| `plugins/` | [plugins/README.md](plugins/README.md) |
+| `skills/` | [skills/README.md](skills/README.md) |
+
+The `mkdir -p` line is not optional: `cp` fails when the target folder does not
+exist, and OpenCode does not create it for you.
+
+Then reference the instruction files in `opencode.jsonc`:
+
+```jsonc
+{
+  "instructions": [
+    "./instructions/secrets-and-verification.md",
+    "./instructions/remote-ssh.md",
+    "./instructions/workspace-hygiene.md",
+    "./instructions/tool-routing.md",
+    "./instructions/measuring.md"
+  ]
+}
+```
+
+`workspace-hygiene.md` keeps scratch files out of the project root. Notes,
+summaries and memory files go to `.omo/`, which stays out of version control.
+
+## Models
+
+No agent in this repository names a model. Each one inherits the model of the session that runs it, so your subscription, quota, and provider choice stay yours.
+
+The consequence: a subagent costs the same model as its parent. If you want cheap search agents, set a model on the ones you want to pin:
+
+```yaml
+---
+description: Codebase search specialist
+mode: subagent
+model: your-provider/your-cheap-model
+---
+```
+
+Pin only what you need. Every pinned model is one more line that goes stale when a provider renames or retires it.
+
+## The agents
+
+| Agent | Role |
+| --- | --- |
+| `orchestrator` | Primary agent. Classifies intent, delegates, never codes directly |
+| `orchestrator-light` | Same routing rules with a shorter prompt |
+| `preplanner` | Surfaces hidden intent and ambiguities before planning |
+| `planner` | Breaks work into tasks |
+| `executor` | Completes a delegated task without re-delegating |
+| `explore` | Codebase search, read-only |
+| `librarian` | External docs and open-source research, read-only |
+| `reviewer` | Correctness, tests, maintainability, security |
+| `debugger` | Failing tests, crashes, production issues |
+| `refactorer` | Clarity and duplication |
+| `architecture-consultant` | Architecture consultation, read-only |
+| `multimodal-looker` | Image, PDF, and diagram interpretation |
+
+The dream agents (`dream-light`, `dream-deep`) ship with
+`@vasilvestre/opencode-dream-memory`, not here, because that plugin pins the
+model each nightly pass uses.
+
+Set the primary one:
+
+```jsonc
+{
+  "default_agent": "orchestrator"
+}
+```
+
+The [agents README](agents/README.md#mapping-to-oh-my-openagent) maps each
+agent to its oh-my-openagent counterpart and names the missing ones.
+
+
+## Companion tools
+
+These are separate projects, not part of the harness. They do not install through
+`install.mjs` and no plugin entry mounts them.
+
+- [`opencode-settings-ui`](https://github.com/vasilvestre/opencode-settings-ui): a Tauri desktop app that reads and edits `opencode.jsonc` with schema validation. Work in progress.
+
+## What this does not replace
+
+Honest list, so you know what you give up by leaving oh-my-openagent:
+
+- **Team mode**: parallel agents with a shared task list and tmux panes.
+- **Background agents**: fire-and-forget subagents with a result queue.
+- **Prometheus interview planning**: a dedicated planner that interviews you.
+- **LSP tools**: OpenCode v2 runs no language server. It drops the `lsp` config key before the runtime sees it, and exposes no `lsp_*` tool. Two plugins cover the gap: `opencode-lsp-suggest` tells the agent when a server is missing, `opencode-lsp` answers diagnostics for PHP, Twig, Python, Rust and Go, plus PHP definition, references and hover. The port is tracked in [anomalyco/opencode#38528](https://github.com/anomalyco/opencode/issues/38528). AST-grep is a plain binary, so `commands/init-deep.md` uses it when `ast-grep` is installed.
+- **Claude Code compatibility**: hooks, commands, and plugins from Claude Code.
+- **Goal and todo enforcement**: re-injecting a continuation prompt when the agent goes idle.
+
+Some of these are on the roadmap. Some are deliberately left out because a prompt cannot enforce them.
+
+## License
+
+MIT for the harness itself: the scripts, and the agents, commands and
+instruction files.
+
+The skills are not all MIT. `ast-grep` is MIT under its own `LICENSE`. The five
+forks of `oh-my-openagent` keep the upstream Sustainable Use License, copied
+into each skill directory with the modification notice. The plugins under
+`plugins/` are separate repositories, each with its own license.
