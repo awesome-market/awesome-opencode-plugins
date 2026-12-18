@@ -26,11 +26,11 @@
 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | 27,421 | Portable ego-browser Skill for AI agent hosts |
 | [**different-ai/openwork**](https://github.com/different-ai/openwork) | 24,792 | Use OpenWork Cloud in OpenCode: sign in once, and your organization's AI… |
 | [**npm/victrid-oh-my-opencode-slim**](https://github.com/alvinunreal/oh-my-opencode-slim) | 10,510 | Lightweight agent orchestration plugin for OpenCode - a slimmed-down fork of… |
-| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 7,008 | Answer me with HTML — an agent skill that answers hard questions with a… |
+| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 7,021 | Answer me with HTML — an agent skill that answers hard questions with a… |
 | [**tuist/tuist**](https://github.com/tuist/tuist) | 5,881 | Run OpenCode's coding tools in Tuist sandboxes on Linux and macOS |
 | [**@plfavreau/opencode-dcp**](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) | 4,582 | Temporary build of @tarquinen/opencode-dcp 3.2.0 with the restart cache fix… |
-| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 1,517 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
-| [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,516 | oh-my-agent hook bridge for OpenCode and Kilo Code |
+| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 1,529 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
+| [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,517 | oh-my-agent hook bridge for OpenCode and Kilo Code |
 | [**@kimaki/plugin-grok-bot**](https://github.com/remorses/kimaki) | 1,464 | OpenCode V2 plugin that adds Grok Bot as a provider: every bot is a model,… |
 | [**@kimaki/plugin-fallback**](https://github.com/remorses/kimaki) | 1,461 | OpenCode V2 plugin that switches account or model per session on rate limit,… |
 | **@anthonyhaussman/opencode-quota** | 1,215 |  |
