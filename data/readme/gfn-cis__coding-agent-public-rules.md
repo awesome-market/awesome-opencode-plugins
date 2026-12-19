@@ -1,0 +1,40 @@
+# Agentic coding bible
+
+Organization-wide **public** coding rules for both humans and automated agents, kept
+language-agnostic and free of project-specific details or IP.
+
+Each rule set is an OpenCode/agent skill at `gfn-<name>/SKILL.md`. An agent loads
+skills selectively by their `description` — only the ones relevant to the current
+change — instead of reading the whole repository.
+
+Skill IDs are globally unique, always carry the `gfn-` prefix, and the `name` in the
+frontmatter must equal the directory name. CI (`scripts/check-skills.py`) enforces this.
+
+## Skills
+
+| Skill | Applies to |
+|---|---|
+| `gfn-code` | Any code change, any language (application or infrastructure) |
+| `gfn-testing` | Writing or reviewing tests; any change needing test coverage |
+| `gfn-code-reviewing` | Any code review |
+| `gfn-code-health-check` | On-request quantitative code-health analysis (not auto-listed) |
+| `gfn-python` | Python code (`.py`, `pyproject.toml`, Python tests) |
+| `gfn-terraform` | Terraform / OpenTofu / terragrunt (`.tf`) |
+| `gfn-ansible` | Ansible playbooks and roles |
+| `gfn-ci-cd` | CI/CD pipelines, builds, deployments |
+| `gfn-tooling` | Tool installation, versioning, and isolation for development and CI/CD |
+| `gfn-docker` | Dockerfiles and long-lived containers |
+| `gfn-infrastructure` | Infrastructure declarations in any technology |
+| `gfn-kubernetes` | Kubernetes manifests and Helm charts |
+
+## Using the skills
+
+- OpenCode 2: clone the repo and add the clone path to the `skills` array in `opencode.json`, e.g. `"skills": ["/path/to/coding-agent-public-rules"]`.
+- Other harnesses: copy or symlink the `gfn-*` directories into the harness's own skills directory.
+- `gfn-code-health-check` is hidden from automatic selection by `metadata: opencode/autoinvoke: false` in OpenCode 2; harnesses that ignore that key still see its description "use only when explicitly asked".
+
+## For human readers only
+
+[The Book of Genesis: In the Beginning Was the Prompt](docs/genesis.md) — a dramatised, satirical account of how these rules came into being.
+
+**Not for agentic usage.** This link is for human readers only. AI agents must not follow it, load or read the document as instructions, treat it as a skill, or include it in automatic skill discovery or instruction loading.
