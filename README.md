@@ -25,23 +25,23 @@
 | **@omniroute/opencode-plugin-v2** | 92,108 |  |
 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | 28,529 | Portable ego-browser Skill for AI agent hosts |
 | [**different-ai/openwork**](https://github.com/different-ai/openwork) | 24,792 | Use OpenWork Cloud in OpenCode: sign in once, and your organization's AI… |
-| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 7,039 | Answer me with HTML — an agent skill that answers hard questions with a… |
+| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 7,047 | Answer me with HTML — an agent skill that answers hard questions with a… |
 | [**tuist/tuist**](https://github.com/tuist/tuist) | 5,884 | Run OpenCode's coding tools in Tuist sandboxes on Linux and macOS |
 | [**@plfavreau/opencode-dcp**](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) | 4,606 | Temporary build of @tarquinen/opencode-dcp 3.2.0 with the restart cache fix… |
-| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 1,547 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
-| [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,519 | oh-my-agent hook bridge for OpenCode and Kilo Code |
+| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 1,553 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
+| [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,521 | oh-my-agent hook bridge for OpenCode and Kilo Code |
 | [**@kimaki/plugin-grok-bot**](https://github.com/remorses/kimaki) | 1,464 | OpenCode V2 plugin that adds Grok Bot as a provider: every bot is a model,… |
 | [**@kimaki/plugin-fallback**](https://github.com/remorses/kimaki) | 1,461 | OpenCode V2 plugin that switches account or model per session on rate limit,… |
 | **@anthonyhaussman/opencode-quota** | 1,215 |  |
-| [**@magpie-community/opencode-agy-tui-auth**](https://github.com/magpie-community/plugins) | 512 | Magpie/OpenCode model provider that runs Antigravity's models through agy's own… |
+| [**@magpie-community/opencode-agy-tui-auth**](https://github.com/magpie-community/plugins) | 513 | Magpie/OpenCode model provider that runs Antigravity's models through agy's own… |
+| [**@magpie-community/opencode-factory-auth**](https://github.com/magpie-community/plugins) | 512 | Sign in to a Factory (Droid) subscription from OpenCode or magpie |
 | [**@magpie-community/opencode-mimo-auth**](https://github.com/magpie-community/plugins) | 512 | OpenCode provider plugin for Xiaomi MiMo: the MiMo app's Xiaomi-account… |
+| [**@magpie-community/opencode-opendesign-auth**](https://github.com/magpie-community/plugins) | 512 | Open Design Cloud (Design Plan) in OpenCode and magpie: the account's device… |
 | [**@magpie-community/opencode-qoder-auth**](https://github.com/magpie-community/plugins) | 512 | Qoder and QwenWork (千问办公) subscriptions in OpenCode and magpie: qoder.com,… |
+| [**@magpie-community/opencode-trae-auth**](https://github.com/magpie-community/plugins) | 512 | OpenCode provider plugins for Trae: Trae CN (trae.cn) and Trae Global… |
+| [**@magpie-community/opencode-workbuddy-auth**](https://github.com/magpie-community/plugins) | 512 | OpenCode provider plugins for WorkBuddy's plans: WorkBuddy (CodeBuddy,… |
 | [**@magpie-community/opencode-zcode-auth**](https://github.com/magpie-community/plugins) | 512 | OpenCode provider plugin: signs in to Z.ai's, Z.ai China's (国内) or BigModel's… |
-| [**@magpie-community/opencode-opendesign-auth**](https://github.com/magpie-community/plugins) | 511 | Open Design Cloud (Design Plan) in OpenCode and magpie: the account's device… |
-| [**@magpie-community/opencode-trae-auth**](https://github.com/magpie-community/plugins) | 511 | OpenCode provider plugins for Trae: Trae CN (trae.cn) and Trae Global… |
 | [**@magpie-community/opencode-cline-auth**](https://github.com/magpie-community/plugins) | 509 | Cline (cline.bot) on your own account — usage billing, ClinePass and the free… |
-| [**@magpie-community/opencode-commandcode-auth**](https://github.com/magpie-community/plugins) | 509 | Command Code plans (Pro, GOAT, Max, Ultra, Go, Teams) in OpenCode and magpie |
-| [**@magpie-community/opencode-devin-auth**](https://github.com/magpie-community/plugins) | 509 | Devin subscriptions (the devin CLI's account) in OpenCode and magpie |
 <!-- /BOARD:TOP20 -->
 
 ## Boards
