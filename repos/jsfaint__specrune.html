@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>jsfaint/specrune · OpenCode Plugins</title>
+<meta name="description" content="SpecRune 的 OpenCode 宿主插件与安装器：全局装配插件、代理、命令，并清理项目级旧文件">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="specrune, jsfaint, jsfaint/specrune, opencode plugin, plugin rankings, npm downloads, star growth, 插件榜单, 星标增长, workflow">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://opencode-plugins.zhuikan.com/repos/jsfaint__specrune">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="jsfaint/specrune · OpenCode Plugins">
+<meta property="og:description" content="SpecRune 的 OpenCode 宿主插件与安装器：全局装配插件、代理、命令，并清理项目级旧文件">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://opencode-plugins.zhuikan.com/repos/jsfaint__specrune">
+<meta property="og:image" content="https://opencode-plugins.zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧩</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=263e74a2">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?dd33260e5868eadddf0b42d47764d8cc";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "jsfaint/specrune", "codeRepository": "https://github.com/SpecRune/SpecRune", "url": "https://opencode-plugins.zhuikan.com/repos/jsfaint__specrune", "description": "SpecRune 的 OpenCode 宿主插件与安装器：全局装配插件、代理、命令，并清理项目级旧文件", "author": {"@type": "Organization", "name": "jsfaint", "url": "https://github.com/SpecRune"}, "isAccessibleForFree": true, "additionalType": "OpenCode plugin", "dateCreated": "2026-11-07", "license": "https://spdx.org/licenses/MIT.html", "keywords": "workflow"}</script>
+</head>
+<body data-repo="jsfaint/specrune" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:var(--accent);stop-opacity:.28"/>
+      <stop offset="100%" style="stop-color:var(--accent);stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" style="stop-color:var(--text-dim)"/>
+      <stop offset="100%" style="stop-color:var(--accent)"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="../" class="brand-home" aria-label="OpenCode Plugins">
+              <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect x="6" y="6" width="36" height="36" rx="9" stroke="url(#sparkStroke)" stroke-width="2.5"/>
+        <polyline points="13,32 21,24 27,28 35,16" stroke="url(#sparkStroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="35" cy="16" r="3" style="fill:var(--accent)"/>
+      </svg>
+      </a>
+      <div>
+        <a href="../" class="brand-home"><h1>OpenCode <span class="grad-text">Plugins</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="../" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/awesome-opencode-plugins" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="../">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">jsfaint/specrune</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="jsfaint__specrune"><img class="rp-side-av" src="https://github.com/SpecRune.png?s=300" width="300" height="300" alt="jsfaint avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">specrune</div>
+      <a class="rp-side-owner" href="https://github.com/SpecRune">jsfaint</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/SpecRune">jsfaint</a>
+        <span class="rp-sep">/</span><span class="rp-name">specrune</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">SpecRune 的 OpenCode 宿主插件与安装器：全局装配插件、代理、命令，并清理项目级旧文件</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>10</b></span><span class="rp-stat" title="downloads30d">↓ <b>2,720</b></span><span class="rp-stat" title="downloads_month">↧ <b>1,807</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="../tags/workflow">workflow</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit rp-verif-skipped"><span class="i18n-zh">有高危信号没跑</span><span class="i18n-en">Skipped — high-risk signals</span></span><span class="rp-meta-bit">plugin</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-11-07</span></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/SpecRune/SpecRune">npm ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">0.11.2</span><a class="rp-dl-a" href="https://www.npmjs.com/package/specrune-opencode/v/0.11.2">0.11.2 ↓</a><span class="rp-dl-ver">0.11.2</span><span class="rp-dl-date">2026-11-21</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+1</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+10</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+10</div><div class="rp-metric-label">月增长</div></div><div class="rp-metric"><div class="rp-metric-num">10</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">2,720</div><div class="rp-metric-label">downloads30d</div></div><div class="rp-metric"><div class="rp-metric-num">1,807</div><div class="rp-metric-label">downloads_month</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">2</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">45</div><div class="rp-metric-label">releases</div></div><div class="rp-metric"><div class="rp-metric-num">1</div><div class="rp-metric-label">forks</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">SpecRune
+
+面向 AI 编码代理的规格驱动工作流引擎（spec-driven workflow for AI coding agents）。
+
+AI 写代码很快，但没人管它「该做什么、做到了哪、是不是真的做对了」。SpecRune 把这件事变成一条轨道：需求先落成规格，实现对照清单，每轮会话自动注入该注入的上下文，注入过程全程可回放。
+
+单静态二进制（Go，CGO_ENABLED=0），支持 Pi、OpenCode、Codex、DSH 四种宿主接入（DSH 的集成装在机器级 ~/.dsh/，不写进项目目录）。技能与宿主插件分 global / project 两种安装模式，同一宿主在同一台机器上二选一。
+
+ 核心特性
+
+| 能力 | 说明 |
+| --- | --- |
+| 规格驱动工作流 | .specrune/spec/ 项目规范 + .specrune/tasks/ 任务四件套（prd → design → implement → record），勾选进度即真实进度 |
+| 自动上下文注入 | 宿主钩子/插件拉起注入桥（Pi / OpenCode / DSH 共用 hook-serve，Codex 走专用事件适配），每轮注入开发者身份、git 状态、活跃任务、工作流阶段 |
+| 注入可观测 | 每份注入落快照（含命中原因与裁剪原因），snapshot list / show / diff 可回放任意两轮 |
+| 任务状态机 | create / start / current / finish / archive，会话绑定显式，worktree 天然隔离 |
+| 子代理派发 | specrune-implement / specrune-check / specrune-research，上下文按清单编译，四个宿主各自接线 |
+| 技能与命令 | 11 个 specrune- 技能（会话续接、需求收敛、实现、检查、收尾、规范维护、离线看板…），Pi / OpenCode 另有斜杠命令，DSH 另有无人值守驱动 |
+| 记忆与检索 | session record 记录会话，mem search 检索四家宿主（Codex / DSH / OpenCode / Pi）的历史对话 |
+| 健康检查 | doctor 校验技能 frontmatter、manifest 引用与安装物；specs --check 校验规格内引用 |
+| 生命周期管理 | update（模板三向合并）、upgrade（自更新：独立二进制走 GitHub Release，npm 安装走 npm，再经 npx 把已装的宿主插件升到同一版本）、uninstall、ablate / restore |
+
+ 安装
+
+ 方式一：npm（推荐）
+
+bash
+npm i -g specrune
+specrune version
+
+
+- specrune 启动器需要 Node.js = 18；四个宿主插件包（specrune-opencode 等）需要 = 20。
+- 推荐全局安装（-g）。npx specrune  也可以：首次经 npx 运行时启动器会自动补装同版本的 specrune。项目内安装（npm i specrune）仍不支持。
+- 四个宿主插件包不带 CLI，整台机器共用上面这一份。装插件时若机器上还没有 specrune，安装器会当场 npm i -g  补上；在 CI、--dry-run 或没有终端的环境里不自动装，这时先手动 npm i -g specrune（或 npm 包里的 specrune-- 平台包）再重跑安装。
+- npm 下升级也用 specrune upgrade（--check 只报告）。宿主安装器自己没有 upgrade：只想重装一个宿主，就带上版本号重跑安装命令（npx @ install； 见下文四宿主能力矩阵的「npm 包」列）。
+
+ 方式二：独立二进制（GitHub Releases）
+
+从 Releases 下载对应平台的单文件二进制（windows / linux / darwin × amd64 / arm64，附 checksums.txt）。
+
+bash
+ Linux amd64 示例（版本号换成要下的那个）
+VERSION=v0.10.0
+curl -fsSLO https://github.com/SpecRune/SpecRune/releases/download/${VERSION}/specrune_${VERSION}_linux_amd64
+curl -fsSLO https://github.com/SpecRune/SpecRune/releases/download/${VERSION}/checksums.txt
+sha256sum -c --ignore-missing checksums.txt    可选：核对产物完整性
+chmod +x specrune_${VERSION}_linux_amd64 &amp;&amp; mv specrune_${VERSION}_linux_amd64 /usr/local/bin/specrune
+
+
+这条路不分发 Node 启动器；这类安装可用 specrune upgrade 自更新（--check 只查不装）。
+
+ 方式三：从源码构建
+
+bash
+task build    产物在 bin/specrune；工具链与构建任务见 CONTRIBUTING.md
+
+
+ 安装模式：global 与 project
+
+技能与宿主插件支持两种安装范围：两处同时启用会让宿主每轮注入两次，技能也会在两处同名出现。
+
+| 模式 | 适用场景 | 技能落点 | 项目里有什么 |
+|---|---|---|---|
+| global（-g，Codex 默认，DSH 仅此范围） | 一台机器多个项目共用 | ~/.agents/skills/；DSH 另链 /skills/ | 只有 .specrune/ |
+| project（OpenCode、Pi 默认） | 项目锁版本 / 全局目录不可写 | /.agents/skills/ | .specrune/、.agents/skills/、宿主目录（如 .opencode/） |
+
+四宿主能力矩阵（ 是宿主适配器标识，不是操作系统，也不是机器名）：
+
+| 适配器 | npm 包 | 插件安装 | 技能 --scope | 说明 |
+|---|---|---|---|---|
+| opencode | specrune-opencode | global / project | global / project | |
+| pi | specrune-pi | global / project | global / project | |
+| codex | specrune-codex | global / project | global / project | 原生插件 默认管理三个 Hooks，技能和子代理全局安装。安装后在 Codex 的 /hooks 审阅并信任</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/SpecRune/SpecRune/releases"><b>0.11.2</b> <span class="rp-rel-tag">0.11.2</span> <span class="rp-item-extra">2026-11-21</span></a></section>
+
+<p class="rp-meta">Snapshot: 2026-12-26T09:16:31Z · Data license Apache-2.0 ·
+<a href="../data/repos/jsfaint__specrune.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=263e74a2"></script>
+<script src="../assets/vendor/purify.min.js?v=263e74a2"></script>
+<script src="../assets/vendor/qrcode.min.js?v=263e74a2"></script>
+<script src="../assets/common.js?v=263e74a2"></script>
+<script src="../assets/repo.js?v=263e74a2"></script>
+</body>
+</html>

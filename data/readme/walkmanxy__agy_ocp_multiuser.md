@@ -1,0 +1,128 @@
+# agy_OCP_multiuser
+
+Fork of [system1970/opencode-antigravity-acp](https://github.com/system1970/opencode-antigravity-acp) for running Google Antigravity (`agy acp`) models natively inside OpenCode 2, extended with concurrent multi-profile support via WSL2 (Windows), live Quota & Resets cards, and Windows fixes.
+
+For full upstream documentation, architecture notes, compliance boundaries, configuration options, and troubleshooting, see the upstream repository or the preserved copy in [`original_readme.md`](./original_readme.md).
+
+---
+
+## Multi-Profile Support (Windows via WSL2)
+
+Additional isolated Antigravity profiles can run concurrently alongside your native Windows `Antigravity (ACP)` profile by spawning an unmodified Linux `agy acp` binary inside WSL2. Each profile keeps its own isolated OS credentials, model catalog, session history, cooldowns, and Quota & resets tracker with zero automatic cross-account fallback.
+
+Currently supported on Windows with WSL2 only.
+
+### Setup a Second Profile in WSL2
+
+1. Open your WSL2 distribution (e.g. `Ubuntu`), install the official Linux Antigravity CLI, and sign in to your second account:
+   ```bash
+   curl -fsSL https://antigravity.google/cli/install.sh | bash
+   agy acp --login
+   ```
+2. In OpenCode Desktop, run `/agy-add-profile` (or click Add profile inside the ACP composer popover).
+3. Enter a display name, pick your WSL2 distribution (detected automatically via `wsl.exe -l -q`), optionally click Check WSL agy to verify the binary path, and click Add profile.
+4. The new provider hot-reloads immediately into the model selector with zero restart.
+
+### Managing Profiles
+
+- `/agy-add-profile [name]` opens the Add Antigravity Profile (WSL2) modal from any session.
+- `/agy-profiles` (or Manage in the ACP popover) lists all profiles with their runner badge (`Native` or `WSL2 · <distro>`), model count, and Use / Remove actions.
+- Profiles are stored in `~/.config/opencode/antigravity-acp-profiles.json` (respecting `OPENCODE_CONFIG_DIR` and `XDG_CONFIG_HOME`).
+- WSL2 profiles default to Pure ACP and automatically translate Windows workspace paths (`D:\path`) to WSL paths (`/mnt/d/path`).
+
+<details>
+<summary>Optional static profile configuration in opencode.jsonc</summary>
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    {
+      "package": "file:///path/to/agy_OCP_multiuser",
+      "options": {
+        "profiles": [
+          { "id": "antigravity-acp", "name": "Antigravity (ACP)", "runner": { "type": "native" } },
+          { "id": "antigravity-acp-wsl", "name": "Antigravity 2 (WSL)", "runner": { "type": "wsl", "distro": "Ubuntu" } }
+        ]
+      }
+    }
+  ]
+}
+```
+
+</details>
+
+---
+
+## Additional Fork Improvements
+
+### Windows Fixes
+- Added `%LOCALAPPDATA%\agy\bin\agy.exe` to `resolveAgyBinary()` in `src/acp-client.ts` so Windows GUI launches find `agy.exe` even when `PATH` has not refreshed.
+- Added `windowsHide: true` to `AcpProcess` and usage spawns so `agy.exe` and `wsl.exe` run without opening stray console windows.
+- Updated `src/debug-tools-log.ts` so opt-in tool diagnostics (`ANTIGRAVITY_ACP_DEBUG_TOOLS=1`) work on `win32`.
+
+### GUI & Quota Tracking
+- Compact ACP composer pill (`order: 1000`) showing the status-colored icon and active approval mode (`Auto`, `Accept edits`, `Ask`, `Plan`), with live profile and connection status in the hover tooltip.
+- Live Quota & resets card inside the ACP popover (`agy --print /usage --output-format json`, 60s cache per profile) with 5-hour and weekly progress bars, local reset times + countdowns, manual refresh, and `/agy-usage` slash command.
+- Tip: Set Background activity alignment -> Right in OpenCode Desktop Settings to align the pill on the right edge above the composer.
+
+### Integrated Upstream PRs
+- [system1970/opencode-antigravity-acp#6](https://github.com/system1970/opencode-antigravity-acp/pull/6): Reject late and queued MCP relay calls after a prompt settles.
+- [system1970/opencode-antigravity-acp#7](https://github.com/system1970/opencode-antigravity-acp/pull/7): Render native Antigravity tool cards, support an optional first-prompt preamble file, and add redacted opt-in tool diagnostics logging.
+- [system1970/opencode-antigravity-acp#8](https://github.com/system1970/opencode-antigravity-acp/pull/8): Guard shared Linux ACP conversations with `flock` and publish the startup hold after acquiring the lock.
+
+---
+
+## Installation
+
+### Option A: Quick Install from npm (OpenCode CLI)
+
+```bash
+opencode plugin add agy-opencode-multiuser
+opencode service restart
+```
+
+You can also install directly from GitHub (`opencode plugin add github:WALKMANxy/agy_OCP_multiuser`).
+
+### Option B: Local Checkout (`opencode.jsonc`)
+
+Clone the repository, install dependencies, and build:
+
+```bash
+npm install
+npm run build
+```
+
+Point `~/.config/opencode/opencode.jsonc` at your local checkout:
+
+```jsonc
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    "file:///path/to/agy_OCP_multiuser"
+  ]
+}
+```
+
+On Windows, use a forward-slash file URL such as `"file:///C:/path/to/agy_OCP_multiuser"`.
+
+Then restart OpenCode's background service and reload (`Ctrl+R`) or reopen OpenCode Desktop:
+
+```bash
+# macOS / Linux
+opencode service restart
+```
+
+```powershell
+# Windows (using OpenCode Desktop's bundled CLI)
+$oc = (Get-ChildItem "$env:APPDATA\ai.opencode.desktop\cli\*\*.exe" | Select-Object -First 1).FullName
+& $oc service restart
+```
+
+## Development & Verification
+
+```bash
+npm run typecheck   # tsc --noEmit
+npm run build       # rebuild dist/gui-experimental.cjs
+bun test            # run unit & integration tests
+```

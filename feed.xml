@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>OpenCode Plugins</title>
+  <link href="https://opencode-plugins.zhuikan.com/feed.xml" rel="self"/>
+  <link href="https://opencode-plugins.zhuikan.com/"/>
+  <id>https://opencode-plugins.zhuikan.com/feed.xml</id>
+  <updated>2026-12-26T09:16:31Z</updated>
+  <entry>
+    <title>[首登] benoror/obsidianos_work +1★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/benoror__obsidianos_work"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/benoror__obsidianos_work</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>ObsidianOS - Work Vault</summary>
+  </entry>
+  <entry>
+    <title>[首登] thinakaranmanokaran/opencode_prompt_enhancer +1★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/thinakaranmanokaran__opencode_prompt_enhancer"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/thinakaranmanokaran__opencode_prompt_enhancer</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>OpenCode TUI plugin that enhances the user&#x27;s prompt through a /enhance modal.</summary>
+  </entry>
+  <entry>
+    <title>[首登] @patronus-protect/opencode-privacy-pii-redaction</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@patronus-protect__opencode-privacy-pii-redaction"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@patronus-protect__opencode-privacy-pii-redaction</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Redacts PII and secrets before the model reads them, and restores them in file edits: emails, phone numbers, cards, IBANs, API keys, passwords. Local, no API key. For OpenCode 1 and 2.</summary>
+  </entry>
+  <entry>
+    <title>[首登] @patronus-protect/opencode-security-prompt-injection</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@patronus-protect__opencode-security-prompt-injection"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@patronus-protect__opencode-security-prompt-injection</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Prompt injection and jailbreak detection with local models, and a guard for dangerous shell commands (rm -rf ~, curl | sh, force push). Runs on your CPU, no API key. For OpenCode 1 and 2.</summary>
+  </entry>
+  <entry>
+    <title>[首登] patronus-protect/patronus-security</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/patronus-protect__patronus-security"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/patronus-protect__patronus-security</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Content moderation with local models: withholds toxic and harmful messages, and keeps toxic answers from the model. Runs on your CPU, no API key. For OpenCode 1 and 2.</summary>
+  </entry>
+  <entry>
+    <title>[首登] harnesstap/opencode-agent-plugin-support</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/harnesstap__opencode-agent-plugin-support"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/harnesstap__opencode-agent-plugin-support</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>OpenCode plugin that loads Claude Code plugins and Agent Plugins (agent-plugins.org) packages as native OpenCode skills, commands, agents, MCP servers, instructions, and hooks.</summary>
+  </entry>
+  <entry>
+    <title>[首登] npm/opencode-livetrace</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__opencode-livetrace"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__opencode-livetrace</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>OpenCode v2 TUI plugin that shows session activity counts and a live phase indicator in the footer and sidebar.</summary>
+  </entry>
+  <entry>
+    <title>[首登] nubebuster/opencode-llama-swap-variants</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/nubebuster__opencode-llama-swap-variants"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/nubebuster__opencode-llama-swap-variants</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>OpenCode plugin: turns llama-swap&#x27;s advertised reasoning efforts into model variants</summary>
+  </entry>
+  <entry>
+    <title>[首登] talldan/opencode-zellij-status</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/talldan__opencode-zellij-status"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/talldan__opencode-zellij-status</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>OpenCode tab status and desktop notifications for Zellij</summary>
+  </entry>
+  <entry>
+    <title>[首登] npm/opencode-lumora</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__opencode-lumora"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__opencode-lumora</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>OpenCode plugin for Lumora: turn screen recordings, screenshots or a website into cinematic product demo videos.</summary>
+  </entry>
+  <entry>
+    <title>[日增] obra/superpowers +3,449★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/obra__superpowers"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/obra__superpowers</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Superpowers plugin for OpenCode.ai - Complete software development workflow with composable skills</summary>
+  </entry>
+  <entry>
+    <title>[日增] citrolabs/ego-lite +1,265★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/citrolabs__ego-lite"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/citrolabs__ego-lite</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Portable ego-browser Skill for AI agent hosts</summary>
+  </entry>
+  <entry>
+    <title>[日增] npm/context-mode +564★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__context-mode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__context-mode</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Context window saver for 11 coding agents. Local and free: sandboxed code execution, FTS5 search, session continuity.</summary>
+  </entry>
+  <entry>
+    <title>[日增] upstash/context7 +355★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/upstash__context7"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/upstash__context7</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Official Context7 plugin for OpenCode — wires up the Context7 MCP server and a documentation skill</summary>
+  </entry>
+  <entry>
+    <title>[日增] mem0ai/mem0 +300★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/mem0ai__mem0"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/mem0ai__mem0</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Mem0 persistent memory plugin for OpenCode — add, search, and manage memories across sessions</summary>
+  </entry>
+  <entry>
+    <title>[日增] npm/openviking-opencode +254★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__openviking-opencode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__openviking-opencode</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>OpenCode plugin for OpenViking — injects indexed repo context into the AI assistant and auto-installs the openviking skill</summary>
+  </entry>
+  <entry>
+    <title>[日增] mksglu/context-mode +182★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/mksglu__context-mode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/mksglu__context-mode</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</summary>
+  </entry>
+  <entry>
+    <title>[日增] othmanadi/planning-with-files +135★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/othmanadi__planning-with-files"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/othmanadi__planning-with-files</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Native OpenCode plugin for planning-with-files: per-turn plan injection, write reminders, compaction flush, a session-idle completion gate, and pwf_init / pwf_status / pwf_check tools.</summary>
+  </entry>
+  <entry>
+    <title>[日增] jazzenchen/agent-hud-open +102★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/jazzenchen__agent-hud-open"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/jazzenchen__agent-hud-open</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On your screen, phone and watch.</summary>
+  </entry>
+  <entry>
+    <title>[日增] getpaseo/paseo +91★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/getpaseo__paseo"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/getpaseo__paseo</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Orchestrate multiple coding agents from desktop and mobile</summary>
+  </entry>
+  <entry>
+    <title>[日增] guillaumemeyer/watermarks-remover +86★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/guillaumemeyer__watermarks-remover"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/guillaumemeyer__watermarks-remover</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>A privacy-first app that strips AI watermarks from content you own.</summary>
+  </entry>
+  <entry>
+    <title>[日增] npm/oh-my-opencode-kikokikok +65★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__oh-my-opencode-kikokikok"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__oh-my-opencode-kikokikok</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>OpenCode plugin - custom agents (oracle, librarian) and enhanced features</summary>
+  </entry>
+  <entry>
+    <title>[日增] @ringofstorms/oh-my-opencode-slim +61★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/@ringofstorms__oh-my-opencode-slim"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/@ringofstorms__oh-my-opencode-slim</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Lightweight agent orchestration plugin for OpenCode - a slimmed-down fork of oh-my-opencode</summary>
+  </entry>
+  <entry>
+    <title>[日增] alvinunreal/oh-my-opencode-slim +61★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/alvinunreal__oh-my-opencode-slim"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/alvinunreal__oh-my-opencode-slim</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Lightweight agent orchestration plugin for OpenCode - a slimmed-down fork of oh-my-opencode</summary>
+  </entry>
+  <entry>
+    <title>[日增] npm/myai-opencode +61★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/npm__myai-opencode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/npm__myai-opencode</id>
+    <updated>2026-12-26T09:16:31Z</updated>
+    <summary>Lightweight agent orchestration plugin for OpenCode - a slimmed-down fork of oh-my-opencode</summary>
+  </entry>
+</feed>

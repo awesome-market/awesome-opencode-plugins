@@ -1,0 +1,73 @@
+# forge-harness
+
+A curated catalog of reusable instructions and tools for software development with AI. A workspace chooses a **bundle** for one step of the work or one part of its stack, and gets what it needs in the format of its own environment: Claude Code, GitHub Copilot, Copilot CLI or OpenCode.
+
+Everything is defined once, in YAML with fixed fields. `pnpm build` makes the files of each environment.
+
+## Bundles
+
+| Bundle | Step | What the agents get |
+| --- | --- | --- |
+| `product` | Product | `/brief`: agree on the goal, the people and the first version |
+| `architecture` | Architecture | `/architecture`: decide each topic, and what must always hold |
+| `sprint` | Sprint | `/sprint`: small stories, in the format that Forge reads |
+| `build` | Build | `/build`: a story with a test for each criterion, the agent `builder`, and rules for code, security and tests |
+| `fix` | Fix a bug | `/fix`: the cause, a test that failed because of it, and the correction in that place |
+| `review` | Review | `/review`: problems with evidence, the agent `reviewer`, and rules for security and tests |
+| `release` | Release | `/release`: if a version can go to production, with its proof and a way back, and rules for delivery |
+| `retro` | End of the sprint | `/retro`: what is done, what is not, and what to change |
+
+These have only rules, and only for the files that they are about:
+
+| Bundle | Standards for |
+| --- | --- |
+| `typescript` | Types, input from outside, errors and promises |
+| `react` | State, effects, lists, accessibility and tests of components |
+| `nextjs` | Server and client components, access, caching and accessibility |
+| `nestjs` | Controllers, services, access, answers and a clean stop |
+| `prisma` | Safe migrations, constraints, transactions and fast queries |
+
+Some have optional MCP servers: `context7`, `github` and `playwright`.
+
+## Use it in a repo
+
+With [Forge](https://github.com/albertocanojaen/forge), in the root folder of the repo:
+
+```sh
+forge harness                                     # choose step by step
+forge harness add build review typescript --for claude-code  # or say it in one line
+forge harness update                              # take the newest version
+```
+
+Or open the tab Harness of the repo in `forge ui`. The choice is in `.forge/harness.yml`. Forge never replaces a file that somebody changed without asking.
+
+## Structure
+
+| Place | What it has |
+| --- | --- |
+| `harness.yml` | The version, and the bundles: which resources go together |
+| `agents/` | Who does the work, and what they can do |
+| `assets/` | Files that a skill reads, such as lists of questions |
+| `mcps/` | Connections to services from outside |
+| `prompts/` | Requests that a person starts by name |
+| `rules/` | Engineering standards, for all files or only for some |
+| `skills/` | Procedures, each with an exact output |
+| `snippets/` | Text that several resources share |
+| `templates/` | Forms that an agent fills in |
+| `tests/` | Valid and invalid results of each skill |
+| `tools/` | Scripts, each with a definition |
+| `trials/` | Tasks for a real agent, with planted mistakes or hidden tests |
+| `built/` | What Forge copies. Made by `pnpm build`, never by hand |
+| `src/` | The program that checks and builds the catalog |
+
+[docs/SPEC.md](docs/SPEC.md) has the fields of each kind.
+
+## Change something
+
+Needs Node 24 and pnpm. Run `pnpm install` once.
+
+1. Change the definition, not `built/`. When `built/` changes, raise `version` in `harness.yml`: the last number for a correction, the middle one for something new. CI checks it. A merge into `main` is the release, because Forge takes the newest commit.
+2. Run `pnpm build`, and then `pnpm check`: types, lint, tests, and that `built/` is up to date.
+3. When you changed what a skill says, run `pnpm try`, or `pnpm try review-bugs` for one task. It starts Claude Code on your computer with each task of `trials/` in a new repo, and costs about $0.20 for each. `--bare` does the same without the harness, so you see if the skill helps at all.
+4. Try it in another repo before you push: `forge harness update --from ../forge-harness`.
+5. Commit the definition and `built/` together.

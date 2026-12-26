@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>stloven/opencode-weixin · OpenCode Plugins</title>
+<meta name="description" content="OpenCode Weixin Bridge — WeChat (iLink / ClawBot) channel plugin for OpenCode: text, media, voice transcription, file sending tool, remote approvals and forms.">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="opencode-weixin, stloven, stloven/opencode-weixin, opencode plugin, plugin rankings, npm downloads, star growth, 插件榜单, 星标增长, sessions, tools, server">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://opencode-plugins.zhuikan.com/repos/stloven__opencode-weixin">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="stloven/opencode-weixin · OpenCode Plugins">
+<meta property="og:description" content="OpenCode Weixin Bridge — WeChat (iLink / ClawBot) channel plugin for OpenCode: text, media, voice transcription, file sending tool, remote approvals and forms.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://opencode-plugins.zhuikan.com/repos/stloven__opencode-weixin">
+<meta property="og:image" content="https://opencode-plugins.zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧩</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=263e74a2">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?dd33260e5868eadddf0b42d47764d8cc";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "stloven/opencode-weixin", "codeRepository": "https://github.com/stloven/opencode-weixin", "url": "https://opencode-plugins.zhuikan.com/repos/stloven__opencode-weixin", "description": "OpenCode Weixin Bridge — WeChat (iLink / ClawBot) channel plugin for OpenCode: text, media, voice transcription, file sending tool, remote approvals and forms.", "author": {"@type": "Organization", "name": "stloven", "url": "https://github.com/stloven"}, "isAccessibleForFree": true, "additionalType": "OpenCode plugin", "dateCreated": "2026-12-12", "license": "https://spdx.org/licenses/MIT.html", "keywords": "sessions,tools,server"}</script>
+</head>
+<body data-repo="stloven/opencode-weixin" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:var(--accent);stop-opacity:.28"/>
+      <stop offset="100%" style="stop-color:var(--accent);stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" style="stop-color:var(--text-dim)"/>
+      <stop offset="100%" style="stop-color:var(--accent)"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="../" class="brand-home" aria-label="OpenCode Plugins">
+              <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect x="6" y="6" width="36" height="36" rx="9" stroke="url(#sparkStroke)" stroke-width="2.5"/>
+        <polyline points="13,32 21,24 27,28 35,16" stroke="url(#sparkStroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="35" cy="16" r="3" style="fill:var(--accent)"/>
+      </svg>
+      </a>
+      <div>
+        <a href="../" class="brand-home"><h1>OpenCode <span class="grad-text">Plugins</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="../" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/awesome-opencode-plugins" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="../">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">stloven/opencode-weixin</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="stloven__opencode-weixin"><img class="rp-side-av" src="https://github.com/stloven.png?s=300" width="300" height="300" alt="stloven avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">opencode-weixin</div>
+      <a class="rp-side-owner" href="https://github.com/stloven">stloven</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/stloven">stloven</a>
+        <span class="rp-sep">/</span><span class="rp-name">opencode-weixin</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">OpenCode Weixin Bridge — WeChat (iLink / ClawBot) channel plugin for OpenCode: text, media, voice transcription, file sending tool, remote approvals and forms.</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>0</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="../tags/sessions">sessions</a><a class="rp-topic" href="../tags/tools">tools</a><a class="rp-topic" href="../tags/server">server</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit rp-verif-verified"><span class="i18n-zh">已实测可装可用</span><span class="i18n-en">Tested: installs &amp; loads</span></span><span class="rp-meta-bit">plugin</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-12-12</span></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/stloven/opencode-weixin">npm ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-dl"><span class="rp-dl-label">下载：</span><span class="rp-dl-t">0.2.0</span><a class="rp-dl-a" href="https://www.npmjs.com/package/@stloven/opencode-weixin/v/0.2.0">0.2.0 ↓</a><span class="rp-dl-ver">0.2.0</span><span class="rp-dl-date">2026-12-13</span></div><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">downloads30d</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">downloads_month</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">forks</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">OpenCode Weixin Bridge
+
+
+
+把微信 ClawBot（腾讯 iLink Bot 协议）接到 OpenCode V2 的 server 插件。不需要 OpenClaw。
+
+npm 包：@stloven/opencode-weixin · 仓库：stloven/opencode-weixin
+
+- 微信单聊消息 → OpenCode 会话 → agent 回复 → 微信
+- 默认每个微信用户一个专用会话；--shared 可接着当前 TUI 会话聊
+- 白名单、去重、typing、长回复分片、断线重连、单实例长轮询
+- /wx-login、/wx-status、/wx-use、/wx-logout 命令
+- 图片/文件/视频双向：入站自动下载给 agent，出站用 [[send-image:]] 等指令回传
+- 权限审批转发到微信（回复 1/2/3）、执行进度消息、question 表单逐字段填写
+
+当前是 M2（媒体双向、远程审批、进度、表单、语音转写）。TUI 二维码弹窗、状态页和 push 通知接管在 M3。
+
+ 环境要求
+
+| 组件 | 要求 |
+|---|---|
+| OpenCode | V2（本机验证 2.5.1） |
+| Node | = 22（插件运行在 OpenCode 服务里） |
+| 微信 | 8.0.70+，已灰度到 ClawBot 插件 |
+| 依赖 | @wechatbot/wechatbot 2.4.x、qrcode |
+
+ 安装
+
+从源码安装（插件按绝对路径加载，OpenCode 的相对路径按服务进程 cwd 解析）：
+
+bash
+git clone https://github.com/stloven/opencode-weixin.git
+
+
+在 opencode.json 里写克隆目录的绝对路径：
+
+jsonc
+{
+  &quot;$schema&quot;: &quot;https://opencode.ai/config.json&quot;,
+  &quot;plugins&quot;: [
+    {
+      &quot;package&quot;: &quot;/absolute/path/to/opencode-weixin&quot;,
+      &quot;options&quot;: {
+        &quot;sessionMode&quot;: &quot;dedicated&quot;,
+        &quot;logLevel&quot;: &quot;info&quot;
+      }
+    }
+  ]
+}
+
+
+仓库里的 opencode.example.json 就是上面的模板。
+
+发布到 npm 后可以直接写包名：
+
+jsonc
+{
+  &quot;plugins&quot;: [&quot;@stloven/opencode-weixin&quot;]
+}
+
+
+保存配置后 OpenCode 会热加载插件，不需要重启服务。
+
+ 首次绑定
+
+1. 在 TUI 里执行：
+
+   
+   /wx-login
+   
+
+   想接着当前会话聊就执行 /wx-login --shared。
+
+2. 插件会：
+
+   - 获取 iLink 登录二维码；
+   - 把二维码贴到当前会话，并保存一份 PNG 到
+     ~/.local/state/opencode/wechat-clawbot/login-qr.png；
+   - 轮询扫码状态。
+
+3. 用微信扫码并确认授权。
+
+4. 绑定成功后，先在微信里给 ClawBot 发一条消息，激活会话。
+
+之后的流程：
+
+
+微信消息 → getupdates 长轮询 → 插件 → OpenCode 会话 → agent
+        ← sendmessage ← 插件 ← 最终回复
+
+
+ 命令
+
+ TUI 命令
+
+| 命令 | 行为 |
+|---|---|
+| /wx-login [--shared] | 扫码绑定；默认专用会话 |
+| /wx-status | 登录、绑定目录、模式、轮询、锁、白名单、最近入站/回复与错误 |
+| /wx-log | 查看最近 40 行插件日志（plugin.log） |
+| /wx-use [--shared] | 把绑定切到当前项目目录 |
+| /wx-logout | 停止轮询、解除绑定、清除凭据 |
+
+ 微信命令
+
+| 命令 | 行为 |
+|---|---|
+| /new | 新建会话，下条消息进入新会话 |
+| /stop | 中断当前任务 |
+| /status | 项目、模式、会话、桥接状态 |
+| /help | 命令列表 |
+| /cancel | 取消微信侧正在填写的表单（仅在有表单时生效） |
+
+有权限审批待处理时，回 1 表示允许一次、2 表示总是允许、3 表示拒绝（也接受“允许/总是/拒绝”等词）。
+有表单待填写时，/stop、/status 等命令仍可用，只有普通文本会交给表单解析，不会被当成 prompt；
+/cancel 取消当前表单。其他文本都会作为 prompt 投递给 agent。
+
+ 媒体
+
+media 打开时（默认）：
+
+- 入站：微信单聊里的图片、文件、视频会自动下载，保存到状态目录 media/ 下，并以附件形式
+  交给 agent（prompt 里带文件 URI 和展示名）。没有配文的媒体会把
+  我发送了图片，请查看附件。（按类型替换）作为提示文本。超过 mediaMaxBytes
+  的入站媒体会被拒绝保存，并提示“文件过大”，建议压缩后重发。
+- 出站：agent 的回复里可以写下面三种指令（大小写不敏感）：
+
+  
+  [[send-image:]]
+  [[send-file:]]
+  [[send-video:]]
+  
+
+   可以是绝对路径，也可以是相对于绑定项目目录的路径。路径必须（按 realpath
+  解析后）位于绑定项目目录或状态目录 media/ 内，指向普通文件，且大小不超过
+  mediaMaxBytes（默认 20 MB）。合法指令会从文本中移除并单独发送媒体；被拒绝的指令
+  会回一条 ⚠️ 已忽略发送指令 …：。单次回复最多发送 10 个媒体，超出部分会跳过并提示。
+
+media: false 时保持 M1 行为：入站媒体只回复“暂不支持…消息”。
+
+ 语音
+
+微信的 voice_item.text 自带服务端转写时，语音会以 【语音转写】 投递给 agent，走正常回合。
+没有转写文本时回复“请发送文字或在微信里转成文字”。不依赖 silk-wasm，也不保存音频文件。
+
+ 远程审批
+
+remotePermission 打开时（默认），属于微信会话的 permission.asked 会转发成微信卡片：
+
+
+🔐 需要授权
+操作：
+资源：
+- 
+回复 1 = 允许一次
+回复 2 = 总是允许
+回复 3 = 拒绝
+
+
+- 回复 1/2/3（或“允许/允许一次/同意”“总是/总是允许”“拒绝/不允许/否”）即调
+  permission.reply；成功和失败都会回一条简短提示。
+- 同一用户有多个待审批时按先后顺序逐个处理，卡片末尾会提示还有几个待审批。
+- 终端先处理掉的请求会通过 permission.replied 事件清理，微信再回复不会重复生效。
+-</pre><h3 class="rp-ph">Latest release</h3><a class="rp-rel" href="https://github.com/stloven/opencode-weixin/releases"><b>0.2.0</b> <span class="rp-rel-tag">0.2.0</span> <span class="rp-item-extra">2026-12-13</span></a></section>
+
+<p class="rp-meta">Snapshot: 2026-12-26T09:16:31Z · Data license Apache-2.0 ·
+<a href="../data/repos/stloven__opencode-weixin.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=263e74a2"></script>
+<script src="../assets/vendor/purify.min.js?v=263e74a2"></script>
+<script src="../assets/vendor/qrcode.min.js?v=263e74a2"></script>
+<script src="../assets/common.js?v=263e74a2"></script>
+<script src="../assets/repo.js?v=263e74a2"></script>
+</body>
+</html>

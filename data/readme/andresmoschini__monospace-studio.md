@@ -1,0 +1,89 @@
+# Monospace Studio
+
+Monospace Studio brings the [monospace](https://github.com/andresmoschini/monospace) project to the
+browser: it is a Vite, React and TypeScript app that renders text diagrams on the page.
+
+It renders its initial diagram: the typed drawing in `src/drawing.ts` goes through the
+`monospace-wasm` WebAssembly renderer (installed from its GitHub Release tarball, see spec 0002) and
+the resulting text is shown on the page. Renovate cannot bump a Release tarball URL, so upgrading
+that package is manual: run the install command in spec 0002 with the new version's tarball.
+
+## Live URLs
+
+Deployed automatically from `main` on Cloudflare Workers (with branch previews for pull requests via
+`wrangler preview`):
+
+| URL / Path                                                                                                                         | Method | Response                                                        |
+| ---------------------------------------------------------------------------------------------------------------------------------- | ------ | --------------------------------------------------------------- |
+| [`https://monospace-studio.andresmoschini.workers.dev/`](https://monospace-studio.andresmoschini.workers.dev/)                     | `GET`  | The built web app (`dist/`)                                     |
+| [`https://monospace-studio.andresmoschini.workers.dev/api/health`](https://monospace-studio.andresmoschini.workers.dev/api/health) | `GET`  | Health check (`200` `{"ok": true}`; other methods return `405`) |
+| `/api`, `/api/*` (unknown routes)                                                                                                  | Any    | JSON `404` `{"error": "Not found"}` instead of client HTML      |
+
+## Roadmap
+
+Monospace Studio belongs to the monospace project, whose stages run in order:
+
+1. core — the foundation that every later stage builds on
+2. CLI — the command-line tools
+3. terminal editor — editing in a terminal
+4. WebAssembly — the renderer compiled for the browser
+5. web app — Monospace Studio is the beginning of this stage
+
+Follow the project in the
+[monospace repository on GitHub](https://github.com/andresmoschini/monospace).
+
+### Now
+
+- Rendering the initial typed diagram in the browser through monospace-wasm.
+
+### Next
+
+Planned next, not yet available:
+
+- Prompt-based diagram generation from a written description.
+- Opening and saving JSON and plain-text files.
+- Interactive editing: select and move shapes, with undo and redo.
+
+### Later
+
+Longer-term goals:
+
+- Richer shape editing controls.
+- Keyboard parity with the terminal editor.
+
+## Run it
+
+Prerequisite: Node, at the version `.nvmrc` names.
+
+```sh
+npm run setup      # install the tooling exactly as package-lock.json describes it
+npm run dev        # the Vite dev server
+npm run dev:worker # the Worker on port 8787; Vite proxies /api to it
+```
+
+The Worker serves the built client from `./dist` (see `wrangler.jsonc`), so run `npm run build` once
+before `npm run dev:worker` on a clean clone to generate `./dist` for the first time.
+
+Other commands:
+
+```sh
+npm run build   # the production build
+npm run typecheck # the TypeScript checks
+npm test        # the app tests
+npm run fix     # auto-fix what the gate can fix
+npm run check   # the whole quality gate; this is what CI runs
+```
+
+## Layout
+
+| Path              | What it is                                                          |
+| ----------------- | ------------------------------------------------------------------- |
+| `index.html`      | The page shell; loads `src/main.tsx`                                |
+| `src/`            | The app: `App.tsx`, the typed `drawing.ts`, styles and tests        |
+| `worker/`         | The Cloudflare Worker: `index.ts` serves `/api/*`, assets otherwise |
+| `wrangler.jsonc`  | Wrangler configuration wiring `dist/` assets to the Worker          |
+| `specs/`          | Feature specifications and their acceptance criteria                |
+| `tools/gate.mjs`  | The quality gate: the single definition of green                    |
+| `tools/lib/`      | Gate helpers (tool resolution, line endings, hooks, tooling state)  |
+| `AGENTS.md`       | Instructions for agents working in this repository                  |
+| `CONTRIBUTING.md` | Setup, the gate's steps, dependency policy and the hooks            |
