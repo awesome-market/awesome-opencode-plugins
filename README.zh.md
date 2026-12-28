@@ -24,24 +24,24 @@
 | :--- | ---: | :--- |
 | [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | 29,794 | Portable ego-browser Skill for AI agent hosts |
 | [**different-ai/openwork**](https://github.com/different-ai/openwork) | 24,861 | Use OpenWork Cloud in OpenCode: sign in once, and your organization's AI… |
-| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 7,137 | Answer me with HTML — an agent skill that answers hard questions with a… |
+| [**qingyuna/answer-me-with-html**](https://github.com/QingYunA/answer-me-with-html) | 7,146 | Answer me with HTML — an agent skill that answers hard questions with a… |
 | [**tuist/tuist**](https://github.com/tuist/tuist) | 5,887 | Run OpenCode's coding tools in Tuist sandboxes on Linux and macOS |
 | [**tarquinen/opencode-dynamic-context-pruning**](https://github.com/Tarquinen/opencode-dynamic-context-pruning) | 4,639 | OpenCode plugin that optimizes token usage by pruning obsolete tool outputs… |
 | [**@plfavreau/opencode-dcp**](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) | 4,635 | Temporary build of @tarquinen/opencode-dcp 3.2.0 with the restart cache fix… |
-| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 2,090 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
+| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 2,148 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
 | [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,550 | oh-my-agent hook bridge for OpenCode and Kilo Code |
 | [**@kimaki/plugin-fallback**](https://github.com/remorses/kimaki) | 1,470 | OpenCode V2 plugin that switches account or model per session on rate limit,… |
 | [**@kimaki/plugin-grok-bot**](https://github.com/remorses/kimaki) | 1,470 | OpenCode V2 plugin that adds Grok Bot as a provider: every bot is a model,… |
 | **@anthonyhaussman/opencode-quota** | 1,215 |  |
 | [**hg552/magpie-armor**](https://github.com/hg552/magpie-armor) | 839 | Armor: prompt-hardening, refusal retry and optional best-of-N selection for… |
+| [**@magpie-community/opencode-agy-tui-auth**](https://github.com/magpie-community/plugins) | 557 | Magpie/OpenCode model provider that runs Antigravity's models through agy's own… |
+| [**@magpie-community/opencode-commandcode-auth**](https://github.com/magpie-community/plugins) | 555 | Command Code plans (Pro, GOAT, Max, Ultra, Go, Teams) in OpenCode and magpie |
+| [**@magpie-community/opencode-devin-auth**](https://github.com/magpie-community/plugins) | 555 | Devin subscriptions (the devin CLI's account) in OpenCode and magpie |
+| [**@magpie-community/opencode-factory-auth**](https://github.com/magpie-community/plugins) | 555 | Sign in to a Factory (Droid) subscription from OpenCode or magpie |
+| [**@magpie-community/opencode-grok-auth**](https://github.com/magpie-community/plugins) | 555 | OpenCode provider plugin: Grok (SuperGrok / X Premium+) through the Grok Build… |
 | [**@magpie-community/opencode-trae-auth**](https://github.com/magpie-community/plugins) | 555 | OpenCode provider plugins for Trae: Trae CN (trae.cn) and Trae Global… |
-| [**@magpie-community/opencode-agy-tui-auth**](https://github.com/magpie-community/plugins) | 554 | Magpie/OpenCode model provider that runs Antigravity's models through agy's own… |
-| [**@magpie-community/opencode-zen-free-auth**](https://github.com/magpie-community/plugins) | 554 | OpenCode Zen free models through the public credential, with native streaming… |
-| [**@magpie-community/opencode-commandcode-auth**](https://github.com/magpie-community/plugins) | 548 | Command Code plans (Pro, GOAT, Max, Ultra, Go, Teams) in OpenCode and magpie |
-| [**@magpie-community/opencode-devin-auth**](https://github.com/magpie-community/plugins) | 548 | Devin subscriptions (the devin CLI's account) in OpenCode and magpie |
-| [**@magpie-community/opencode-kiro-auth**](https://github.com/magpie-community/plugins) | 548 | Kiro subscriptions (Free, Pro, Pro+, Power) in OpenCode and magpie |
-| [**@magpie-community/opencode-zed-auth**](https://github.com/magpie-community/plugins) | 547 | Sign in to a Zed subscription (Zed Pro, trial, student, business) from OpenCode… |
-| [**@magpie-community/opencode-workbuddy-auth**](https://github.com/magpie-community/plugins) | 546 | OpenCode provider plugins for WorkBuddy's plans: WorkBuddy (CodeBuddy,… |
+| [**@magpie-community/opencode-workbuddy-auth**](https://github.com/magpie-community/plugins) | 555 | OpenCode provider plugins for WorkBuddy's plans: WorkBuddy (CodeBuddy,… |
+| [**@magpie-community/opencode-zed-auth**](https://github.com/magpie-community/plugins) | 555 | Sign in to a Zed subscription (Zed Pro, trial, student, business) from OpenCode… |
 <!-- /BOARD:TOP20 -->
 
 ## 榜单
