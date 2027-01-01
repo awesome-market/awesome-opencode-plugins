@@ -22,26 +22,26 @@
 
 | 插件 | Stars | 简介 |
 | :--- | ---: | :--- |
-| [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | 29,794 | Portable ego-browser Skill for AI agent hosts |
+| [**citrolabs/ego-lite**](https://github.com/citrolabs/ego-lite) | 30,886 | Portable ego-browser Skill for AI agent hosts |
 | [**different-ai/openwork**](https://github.com/different-ai/openwork) | 24,927 | Use OpenWork Cloud in OpenCode: sign in once, and your organization's AI… |
 | [**tuist/tuist**](https://github.com/tuist/tuist) | 5,900 | Run OpenCode's coding tools in Tuist sandboxes on Linux and macOS |
+| [**@plfavreau/opencode-dcp**](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) | 4,648 | Temporary build of @tarquinen/opencode-dcp 3.2.0 with the restart cache fix… |
 | [**tarquinen/opencode-dynamic-context-pruning**](https://github.com/Tarquinen/opencode-dynamic-context-pruning) | 4,639 | OpenCode plugin that optimizes token usage by pruning obsolete tool outputs… |
-| [**@plfavreau/opencode-dcp**](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) | 4,635 | Temporary build of @tarquinen/opencode-dcp 3.2.0 with the restart cache fix… |
-| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 2,589 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
+| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 2,661 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
 | [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,557 | oh-my-agent hook bridge for OpenCode and Kilo Code |
 | [**@kimaki/plugin-grok-bot**](https://github.com/remorses/kimaki) | 1,474 | OpenCode V2 plugin that adds Grok Bot as a provider: every bot is a model,… |
 | [**@kimaki/plugin-fallback**](https://github.com/remorses/kimaki) | 1,473 | OpenCode V2 plugin that switches account or model per session on rate limit,… |
 | [**hg552/magpie-armor**](https://github.com/hg552/magpie-armor) | 926 | Armor: prompt-hardening, refusal retry and optional best-of-N selection for… |
-| [**@magpie-community/opencode-trae-auth**](https://github.com/magpie-community/plugins) | 583 | OpenCode provider plugins for Trae: Trae CN (trae.cn) and Trae Global… |
-| [**windsander/mebular**](https://github.com/Windsander/Mebular) | 579 | Opt-in OpenCode V2 server plugin for Mebular Memory Runtime (OpenChamber). \| 面向… |
-| [**@magpie-community/opencode-agy-tui-auth**](https://github.com/magpie-community/plugins) | 576 | Magpie/OpenCode model provider that runs Antigravity's models through agy's own… |
-| [**@magpie-community/opencode-opendesign-auth**](https://github.com/magpie-community/plugins) | 571 | Open Design Cloud (Design Plan) in OpenCode and magpie: the account's device… |
-| [**@magpie-community/opencode-zen-free-auth**](https://github.com/magpie-community/plugins) | 571 | OpenCode Zen free models through the public credential, with native streaming… |
-| [**@jianmu-plugins/opencode-antigravity-auth**](https://github.com/magpie-community/plugins) | 545 | Sign in to Antigravity with a Google account from OpenCode or magpie: Gemini,… |
-| [**@jianmu-plugins/opencode-astudio-auth**](https://github.com/magpie-community/plugins) | 545 | AStudio (iFLYTEK Astron Studio) sign-in as an OpenCode/magpie provider: browser… |
-| [**@jianmu-plugins/opencode-atomcode-auth**](https://github.com/magpie-community/plugins) | 545 | AtomCode (AtomGit CodingPlan) for Magpie and OpenCode: browser OAuth or local… |
-| [**@jianmu-plugins/opencode-autoclaw-auth**](https://github.com/magpie-community/plugins) | 545 | OpenCode provider plugin for AutoClaw (Zhipu OpenClaw): oversea web sign-in… |
-| [**@jianmu-plugins/opencode-cline-auth**](https://github.com/magpie-community/plugins) | 545 | Cline (cline.bot) on your own account — usage billing, ClinePass and the free… |
+| [**@jianmu-plugins/opencode-antigravity-auth**](https://github.com/magpie-community/plugins) | 585 | Sign in to Antigravity with a Google account from OpenCode or magpie: Gemini,… |
+| [**@jianmu-plugins/opencode-astudio-auth**](https://github.com/magpie-community/plugins) | 585 | AStudio (iFLYTEK Astron Studio) sign-in as an OpenCode/magpie provider: browser… |
+| [**@jianmu-plugins/opencode-atomcode-auth**](https://github.com/magpie-community/plugins) | 585 | AtomCode (AtomGit CodingPlan) for Magpie and OpenCode: browser OAuth or local… |
+| [**@jianmu-plugins/opencode-autoclaw-auth**](https://github.com/magpie-community/plugins) | 585 | OpenCode provider plugin for AutoClaw (Zhipu OpenClaw): oversea web sign-in… |
+| [**@jianmu-plugins/opencode-cline-auth**](https://github.com/magpie-community/plugins) | 585 | Cline (cline.bot) on your own account — usage billing, ClinePass and the free… |
+| [**@jianmu-plugins/opencode-cloudflare-workers-ai-auth**](https://github.com/magpie-community/plugins) | 585 | Cloudflare Workers AI provider plugin for Magpie with template URL and auto… |
+| [**@jianmu-plugins/opencode-codearts-auth**](https://github.com/magpie-community/plugins) | 585 | Huawei Cloud in OpenCode and magpie: CodeArts (码道) and OfficeAce (AgentArts),… |
+| [**@jianmu-plugins/opencode-commandcode-auth**](https://github.com/magpie-community/plugins) | 585 | Command Code plans (Pro, GOAT, Max, Ultra, Go, Teams) in OpenCode and magpie |
+| [**@jianmu-plugins/opencode-copilot-auth**](https://github.com/magpie-community/plugins) | 585 | GitHub Copilot on GitHub.com and GitHub Enterprise, with account quota and… |
+| [**@jianmu-plugins/opencode-cursor-auth**](https://github.com/magpie-community/plugins) | 585 | Cursor subscriptions (Pro, Pro+, Ultra, Teams) in OpenCode and magpie, through… |
 <!-- /BOARD:TOP20 -->
 
 ## 榜单
