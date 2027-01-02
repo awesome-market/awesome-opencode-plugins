@@ -1,0 +1,149 @@
+<p align="right">
+  <strong>English</strong> | <a href="./README.zh-cn.md">简体中文</a>
+</p>
+
+# newtype OS
+
+**Research, write, edit and verify claims against your own files.**
+
+Created by [huangyihe](https://x.com/huangyihe).
+
+<p>
+  <a href="https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg"><strong>Download newtype Workstation</strong></a>
+  ·
+  <a href="#newtype-cli"><strong>Install newtype CLI</strong></a>
+  ·
+  <a href="#opencode-plugin"><strong>Use the open-source plugin</strong></a>
+</p>
+
+<p>
+  <a href="https://www.npmjs.com/package/@newtype-os/cli"><img src="https://img.shields.io/npm/v/@newtype-os/cli?label=%40newtype-os%2Fcli" alt="@newtype-os/cli version" /></a>
+  <a href="https://www.npmjs.com/package/@newtype-os/plugin"><img src="https://img.shields.io/npm/v/@newtype-os/plugin?label=%40newtype-os%2Fplugin" alt="@newtype-os/plugin version" /></a>
+  <img src="https://img.shields.io/badge/plugin-maintenance%20mode-6b7280" alt="Plugin maintenance mode" />
+</p>
+
+[![newtype Workstation — AI content team](./assets/social-preview.png)](https://os.newtype.pro/)
+
+> **Which version should I use?**
+>
+> - **Apple Silicon Mac:** choose **newtype Workstation** for the complete native workspace.
+> - **Windows, Linux, Intel Mac, or terminal-first workflows:** choose **newtype CLI**.
+> - **Existing OpenCode users:** use the open-source **`@newtype-os/plugin`** compatibility edition.
+
+> **Repository scope:** This repository contains the open-source `@newtype-os/plugin` code and hosts official newtype Workstation release binaries. The source code for newtype Workstation and the integrated CLI is not included here.
+
+## What is newtype OS?
+
+newtype OS helps you research, draft and check your work against your own files. For a year in review, ask Chief to find two articles where your opinion seems to have changed. Open the cited passages, compare them in context, then decide whether to draft the story.
+
+In Workstation 0.3.33 and newtype CLI 0.1.2, Chief handles small requests directly and breaks larger ones into tasks within your permissions and budget. Model selection favors quality while accounting for time and cost.
+
+When research pauses, open `/runs` in the original conversation. Review usage and approve a new limit to continue, or use the available sources for an unverified draft while the task stays paused. New external research tasks start with 200,000 tokens. Reported cache reads are tracked separately. Existing tasks keep their original limits. Main chat usage may still incur charges.
+
+## Choose your version
+
+| Product | Best for | Development status | Source in this repository |
+| --- | --- | --- | --- |
+| **newtype Workstation** | Apple Silicon Mac users who want a native content workspace | Active development | No |
+| **newtype CLI** | Cross-platform and terminal-first users | Active development | No |
+| **OpenCode plugin** | Existing OpenCode users | Maintenance mode | Yes |
+
+The task and Wiki examples below work in both the Workstation terminal and the standalone CLI. Install the standalone CLI to use the `nt` command from a system shell or another AI tool.
+
+## Install
+
+### newtype Workstation
+
+A native Mac content workspace with a Ulysses-inspired three-column writing interface, Markdown editing and preview, and a floating newtype OS terminal.
+
+[**Download newtype Workstation 0.3.33 for Apple Silicon**](https://github.com/newtype-01/newtype-os/releases/download/workstation-latest/newtype-workstation-mac-arm64.dmg)
+
+Requirements: Apple Silicon (M1 or later) and macOS 11.5 or later.
+
+Version 0.3.33 (Build 41) includes newtype CLI 0.1.2. Use /me to create or connect a personal profile (本命纸). The main model receives the current core summary for the selected folder and its subfolders. Review suggested preferences with /memory review. Use /me update to submit a proposal without modifying the master profile.
+
+> This build is ad-hoc signed and has not been notarized by Apple. macOS may require you to choose **Open Anyway** in **System Settings → Privacy & Security** after the first launch attempt. Download it only from this GitHub repository and verify the published SHA-256.
+
+SHA-256: `144175cf24011cb7ed280a617b450696e4b03f372969fcbf5f3472c9bdcf0861`
+
+Save your work and quit the old app. Open the DMG, drag `newtype Workstation` into Applications and choose Replace if prompted. This preview updates manually. The built-in terminal needs no separate CLI installation.
+
+[View Workstation release history](https://github.com/newtype-01/newtype-os/releases?q=workstation-v)
+
+### newtype CLI
+
+Install or upgrade the standalone CLI, then run `nt` or `newtype` from your project directory.
+
+```bash
+npm install -g @newtype-os/cli@0.1.2
+nt --version
+nt
+```
+
+Global configuration lives in `~/.config/newtype/` and project data in `.newtype/`. Installing the standalone CLI leaves the copy bundled with Workstation unchanged.
+
+### OpenCode plugin
+
+If you already use [OpenCode](https://github.com/anomalyco/opencode):
+
+```bash
+cd ~/.config/opencode
+bun add @newtype-os/plugin
+```
+
+Add the plugin to `~/.config/opencode/opencode.json`:
+
+```json
+{
+  "plugin": ["newtype-profile"]
+}
+```
+
+The plugin uses OpenCode's `~/.config/opencode/` and `.opencode/` namespaces.
+
+See the [plugin guide](./docs/plugin-guide.md) for configuration and development details. Read the [maintenance policy](./MAINTENANCE.md) before proposing substantial plugin features.
+
+## Try CLI 0.1.2
+
+1. **Trace a claim.** With an existing Wiki, try `/wiki search research`. Select a result to see five lines on either side, then open the full text. Ctrl+G returns to the cited line. Esc goes back one level. Start a new Wiki with `/wiki setup`.
+2. **Review any migration.** If two legacy navigation files are detected, preview the upgrade, keep the existing layout, or learn more. Reopen the preview with `/wiki migrate`. Changes require confirmation. Inspect batches with `/wiki history`.
+3. **Define the deliverable.** Ask Chief to find two quotes, explain the disagreement and wait before drafting. Inspect progress with `/runs`, pause with `/pause` and review controlled edits with `/doc history`. The `/agents` switcher appears only for multiple visible primary agents. Per-agent model setup is optional.
+
+## Use newtype OS from another AI tool
+
+Run these in the project directory. The first two commands return local data as JSON. The last previews the bundled Skill installation for Codex. Remove `--dry-run` to install it, or use `--agent claude-code` for Claude Code.
+
+```bash
+nt commands --json
+nt wiki search "research" --json
+nt init --project . --agent codex --dry-run
+```
+
+If Codex is not detected, check for an existing `.agents/` or `.codex/` directory in your project. For a user-wide installation, preview `nt init --global --agent codex --dry-run`.
+
+The Skill explains source verification, task tracking, errors and approvals for writes. Customized files are skipped by default. Review differences before using `--force` to back up and replace them. Restart the host tool after installation.
+
+## Maintenance and contributions
+
+`@newtype-os/plugin` is in **maintenance mode**. We welcome focused compatibility, security, documentation, and critical bug fixes. New product development is concentrated in newtype Workstation and newtype CLI.
+
+Before opening a pull request, read:
+
+- [Maintenance policy](./MAINTENANCE.md)
+- [Contributing guide](./CONTRIBUTING.md)
+
+## Project history
+
+newtype OS began as a fork of [oh-my-opencode, now oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent), and evolved through extensive customization for content-production workflows. It later expanded into an integrated CLI and a native Workstation. The fork relationship and upstream attribution are intentionally preserved as part of the project's open-source lineage.
+
+## Links
+
+- **Website:** [os.newtype.pro](https://os.newtype.pro/)
+- **Workstation releases:** [GitHub Releases](https://github.com/newtype-01/newtype-os/releases?q=workstation-v)
+- **YouTube:** [youtube.com/@huanyihe777](https://www.youtube.com/@huanyihe777)
+- **X:** [x.com/huangyihe](https://x.com/huangyihe)
+- **Substack:** [newtype.pro](https://newtype.pro/)
+
+## License
+
+Based on [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) and distributed under the [SUL-1.0 License](./LICENSE.md).

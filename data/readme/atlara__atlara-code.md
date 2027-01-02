@@ -1,0 +1,90 @@
+# Atlara Code
+
+<p align="center">
+  <img src=".github/assets/atlara-code-demo.gif" alt="Atlara Code: runs on your computer, plans every change for you to approve, checks its own work, and imports Claude Code or Codex conversations" width="800" />
+</p>
+
+A local-first AI coding agent. It reads your project, plans a change, and makes it once you
+approve, using a model that runs on your own computer through the
+[Atlara app](https://atlara.ai), or any model in Atlara's cloud when you want one.
+
+Atlara Code is based on [OpenCode](https://github.com/anomalyco/opencode). It keeps OpenCode's
+agent, desktop app and terminal interface, and adds:
+
+- **Offline by default.** With the Atlara app installed, models run on your machine. Atlara picks
+  the coding model that suits your computer and keeps it tuned for it; your code and prompts are
+  not sent to any cloud model.
+- **Looks after local models.** Each local model gets the context window Atlara sized for your
+  computer, so long conversations are compressed before they overflow instead of silently losing their
+  start. When a conversation passes 70% of the window you are told, and can keep going, compress now,
+  switch to a larger installed model or, with a key, use Atlara Cloud.
+- **Web and browser.** The agent can fetch pages, search the web (built in, free and with no key; it
+  runs through the Atlara app when it is running) and,
+  in the desktop app, drive a browser to check your app as it builds it. Small local models may use
+  these tools less reliably than larger ones.
+- **Atlara Cloud when you need it.** Connect it in your browser (or paste an Atlara API key) in
+  Settings → Providers → Atlara Cloud to use any model in Atlara's catalogue, or `auto` to let Atlara
+  pick one per request. Other
+  well-known providers (OpenRouter, Anthropic, OpenAI and the rest) work as in OpenCode; to keep memory
+  for local models, rarely used ones are left out (set `ATLARA_ALL_PROVIDERS=1` to list them all).
+- **Plan first.** A change starts as a plan you can read, edit and approve before any file is
+  touched. The approval prompt says what will change.
+- **Checks its own work.** After applying a plan it runs your project's own type check, lint and tests
+  (found from your project files) and tells you in plain words what changed, file by file, and what the
+  checks showed. It does not fix failures unless you ask. Turn it off per project with
+  `.atlara/config.json` `{"checkAfterApply": false}`.
+- **Understand what it does.** When you approve plans faster than you could read them, or a plan
+  touches risky areas (data, security, deletes), Atlara Code asks a quick question about the plan
+  first. You can skip it.
+- **Suggests a cheaper model.** At the start of an Atlara Cloud session, when a model costing half as
+  much or less is good enough for your task, it offers to switch. You decide.
+- **Bring your Claude Code or Codex conversation.** Type `/import` to pick one of this project's
+  conversations from Claude Code or Codex (or `/import <file>`) and carry on where you left off. Atlara Code
+  reads a condensed record of it from your computer; nothing is uploaded.
+- **Your project's rules.** Cursor rules (`.cursor/rules/`, `.cursorrules`) are followed as well
+  as `AGENTS.md`.
+
+## See it
+
+**It asks before you approve** a plan that touches something risky:
+
+<img src=".github/assets/atlara-code-plan-question.png" alt="Atlara Code asking what changes for yearly plans before a line of checkout code is removed" width="700" />
+
+**It suggests a cheaper model** when one is good enough:
+
+<img src=".github/assets/atlara-code-model-suggestion.png" alt="Atlara Code suggesting a cheaper model for the task, with options to switch or keep the current one" width="700" />
+
+## Install
+
+**Windows:** download
+[`atlara-code-desktop-win-x64.exe`](https://github.com/Atlara/atlara-code/releases/latest/download/atlara-code-desktop-win-x64.exe)
+and run it. It is signed by Saara Inc. A newly released installer can still show "Windows protected your
+PC" for a while: click **More info**, check the publisher, then **Run anyway**.
+
+**macOS (Apple silicon):** download
+[`atlara-code-desktop-mac-arm64.dmg`](https://github.com/Atlara/atlara-code/releases/latest/download/atlara-code-desktop-mac-arm64.dmg),
+open it and drag Atlara Code to Applications. It is signed and notarised by Apple.
+
+**For local models**, install the [Atlara app](https://atlara.ai/download) and download a model in
+it. Atlara Code asks you to start Atlara if it is not running, or carries on without it with
+other providers.
+
+## Build from source
+
+See [ATLARA_FORK.md](ATLARA_FORK.md) for how the fork is organised, the terminal launcher, and the
+Windows build steps.
+
+## What Atlara Code reports
+
+Nothing, unless you connect an Atlara account. Once connected, Atlara Code reports a few milestones to Atlara: it started, it answered from a model on your computer, it answered from Atlara Cloud, and a once-a-day check-in. Each report names the milestone and your computer's rough size (memory range, GPU type and GPU memory range, operating system), under the account you connected. It never includes your prompts, code, file names, paths or project names. The code is in [`packages/core/src/plugin/atlara-app-events.ts`](packages/core/src/plugin/atlara-app-events.ts).
+
+## Contributing
+
+Bug reports and pull requests are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md). Report security
+issues privately as described in [SECURITY.md](SECURITY.md).
+
+## License
+
+Atlara Code is released under the [Apache License 2.0](LICENSE). The OpenCode code it is built on
+is under the MIT License: its copyright notice and licence text are kept in
+[LICENSE-OPENCODE](LICENSE-OPENCODE). See [NOTICE](NOTICE).

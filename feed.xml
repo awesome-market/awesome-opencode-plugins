@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>OpenCode Plugins</title>
+  <link href="https://opencode-plugins.zhuikan.com/feed.xml" rel="self"/>
+  <link href="https://opencode-plugins.zhuikan.com/"/>
+  <id>https://opencode-plugins.zhuikan.com/feed.xml</id>
+  <updated>2027-01-02T19:47:34Z</updated>
+  <entry>
+    <title>[首登] arthurfiorette/opencode-super-sessions +6★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/arthurfiorette__opencode-super-sessions"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/arthurfiorette__opencode-super-sessions</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>OpenCode V2 plugin: session browser overlay with archiving and pull request and issue tracking</summary>
+  </entry>
+  <entry>
+    <title>[首登] agent-data/jobber +1★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/agent-data__jobber"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/agent-data__jobber</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Turn any coding agent into a job search assistant.</summary>
+  </entry>
+  <entry>
+    <title>[首登] 60stech/opencode-multiprovider-orchestrator +1★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/60stech__opencode-multiprovider-orchestrator"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/60stech__opencode-multiprovider-orchestrator</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>MultiProvider Orchestrator by 60s Tech: OpenCode and Pi plugin/runtime for multi-provider agent routing, dynamic model discovery and fallback cascades. No credentials stored.</summary>
+  </entry>
+  <entry>
+    <title>[首登] yuseferi/opencode-model-orchestrator</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/yuseferi__opencode-model-orchestrator"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/yuseferi__opencode-model-orchestrator</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>OpenCode plugin: cost-aware subagent routing (scout / builder / architect / reviewer), presets, guards, a short playbook and a TUI HUD.</summary>
+  </entry>
+  <entry>
+    <title>[首登] alfredo-petri/ai-dev-framework</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/alfredo-petri__ai-dev-framework"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/alfredo-petri__ai-dev-framework</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Local MCP server for engineering skills, workflow planning and supervised execution</summary>
+  </entry>
+  <entry>
+    <title>[首登] brainervirus/opencode-usage</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/brainervirus__opencode-usage"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/brainervirus__opencode-usage</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Native OpenCode Desktop Usage modal, titlebar pill, and composer pill aggregating OpenCode Go/Console, Google AI Ultra, Gemini Agent, and any provider-usage.* RPC plugin</summary>
+  </entry>
+  <entry>
+    <title>[首登] crosstalkmcp/crosstalk</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/crosstalkmcp__crosstalk"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/crosstalkmcp__crosstalk</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>CrossTalk room notifications and sidebars for OpenCode V2</summary>
+  </entry>
+  <entry>
+    <title>[日增] dietrichgebert/ponytail +4,453★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/dietrichgebert__ponytail"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/dietrichgebert__ponytail</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Lazy senior dev mode for AI agents. The best code is the code you never wrote.</summary>
+  </entry>
+  <entry>
+    <title>[日增] sergebulaev/linkedin-skills +81★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/sergebulaev__linkedin-skills"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/sergebulaev__linkedin-skills</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</summary>
+  </entry>
+  <entry>
+    <title>[日增] mksglu/context-mode +78★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/mksglu__context-mode"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/mksglu__context-mode</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</summary>
+  </entry>
+  <entry>
+    <title>[日增] leavewhite9088/harness-bus +49★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/leavewhite9088__harness-bus"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/leavewhite9088__harness-bus</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>OpenCode plugin for Harness Bus — dispatch local native AI coding CLIs via hbus from OpenCode without switching windows.</summary>
+  </entry>
+  <entry>
+    <title>[日增] guillaumemeyer/watermarks-remover +39★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/guillaumemeyer__watermarks-remover"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/guillaumemeyer__watermarks-remover</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>A privacy-first app that strips AI watermarks from content you own.</summary>
+  </entry>
+  <entry>
+    <title>[日增] jazzenchen/agent-hud-open +37★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/jazzenchen__agent-hud-open"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/jazzenchen__agent-hud-open</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On your screen, phone and watch.</summary>
+  </entry>
+  <entry>
+    <title>[日增] getpaseo/paseo +33★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/getpaseo__paseo"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/getpaseo__paseo</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Orchestrate multiple coding agents from desktop and mobile</summary>
+  </entry>
+  <entry>
+    <title>[日增] qingyuna/answer-me-with-html +19★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/qingyuna__answer-me-with-html"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/qingyuna__answer-me-with-html</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。</summary>
+  </entry>
+  <entry>
+    <title>[日增] tarquinen/opencode-dynamic-context-pruning +12★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/tarquinen__opencode-dynamic-context-pruning"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/tarquinen__opencode-dynamic-context-pruning</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>OpenCode plugin that optimizes token usage by pruning obsolete tool outputs from conversation context</summary>
+  </entry>
+  <entry>
+    <title>[日增] deusdata/codebase-memory-mcp +11★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/deusdata__codebase-memory-mcp"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/deusdata__codebase-memory-mcp</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations and change-aware test selection.</summary>
+  </entry>
+  <entry>
+    <title>[日增] anbeime/skill +11★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/anbeime__skill"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/anbeime__skill</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>收录最全、更新最快的技能Skills商店：精选原创技能包（涵盖文档处理、内容创作、编程开发、机器学习、自动化工作流），全部打包好可直接安装使用！同时自动抓取GitHub上万个Skills项目，按分类、更新时间、Star数量整理。The most comprehensive and frequently updated AI Agent skill library, featuring curated skill packs across document processing, content creation, programming, machine learning, automated</summary>
+  </entry>
+  <entry>
+    <title>[日增] diygod/rsshub +9★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/diygod__rsshub"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/diygod__rsshub</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Make RSS Great Again!</summary>
+  </entry>
+  <entry>
+    <title>[日增] javis603/token-monitor +9★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/javis603__token-monitor"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/javis603__token-monitor</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Local-first desktop widget for tracking token usage, costs, limits, and session activity across 48+ AI coding tools—including Claude Code, Codex, Cursor, OpenCode, OpenClaw, and more—with multi-device sync.</summary>
+  </entry>
+  <entry>
+    <title>[日增] anywhere-labs/agents-anywhere +9★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/anywhere-labs__agents-anywhere"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/anywhere-labs__agents-anywhere</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>跨设备的开源Agent工作台</summary>
+  </entry>
+  <entry>
+    <title>[日增] openchamber/openchamber +8★</title>
+    <link href="https://opencode-plugins.zhuikan.com/repos/openchamber__openchamber"/>
+    <id>https://opencode-plugins.zhuikan.com/repos/openchamber__openchamber</id>
+    <updated>2027-01-02T19:47:34Z</updated>
+    <summary>Open-source workspace for AI coding agents. Work with one agent or coordinate dozens. Choose your models, run on your own machines and pick up where you left off from any device.</summary>
+  </entry>
+</feed>

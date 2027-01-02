@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>anthonyli/token-free-model-plugin · OpenCode Plugins</title>
+<meta name="description" content="token-free-model-plugin · Token 自由｜在 Magpie 里接入本地模型和云端免费额度，额度用尽自动切换。">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="token-free-model-plugin, anthonyli, anthonyli/token-free-model-plugin, opencode plugin, plugin rankings, npm downloads, star growth, 插件榜单, 星标增长, models, server">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://opencode-plugins.zhuikan.com/repos/anthonyli__token-free-model-plugin">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="anthonyli/token-free-model-plugin · OpenCode Plugins">
+<meta property="og:description" content="token-free-model-plugin · Token 自由｜在 Magpie 里接入本地模型和云端免费额度，额度用尽自动切换。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://opencode-plugins.zhuikan.com/repos/anthonyli__token-free-model-plugin">
+<meta property="og:image" content="https://opencode-plugins.zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧩</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=2591d797">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?dd33260e5868eadddf0b42d47764d8cc";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "anthonyli/token-free-model-plugin", "codeRepository": "https://github.com/anthonyli/token-free-model-plugin", "url": "https://opencode-plugins.zhuikan.com/repos/anthonyli__token-free-model-plugin", "description": "token-free-model-plugin · Token 自由｜在 Magpie 里接入本地模型和云端免费额度，额度用尽自动切换。", "author": {"@type": "Organization", "name": "anthonyli", "url": "https://github.com/anthonyli"}, "isAccessibleForFree": true, "additionalType": "OpenCode plugin", "dateCreated": "2026-12-13", "license": "https://spdx.org/licenses/Apache-2.0.html", "keywords": "models,server"}</script>
+</head>
+<body data-repo="anthonyli/token-free-model-plugin" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:var(--accent);stop-opacity:.28"/>
+      <stop offset="100%" style="stop-color:var(--accent);stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" style="stop-color:var(--text-dim)"/>
+      <stop offset="100%" style="stop-color:var(--accent)"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="../" class="brand-home" aria-label="OpenCode Plugins">
+              <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect x="6" y="6" width="36" height="36" rx="9" stroke="url(#sparkStroke)" stroke-width="2.5"/>
+        <polyline points="13,32 21,24 27,28 35,16" stroke="url(#sparkStroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="35" cy="16" r="3" style="fill:var(--accent)"/>
+      </svg>
+      </a>
+      <div>
+        <a href="../" class="brand-home"><h1>OpenCode <span class="grad-text">Plugins</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="../" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/awesome-opencode-plugins" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="../">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">anthonyli/token-free-model-plugin</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="anthonyli__token-free-model-plugin"><img class="rp-side-av" src="https://github.com/anthonyli.png?s=300" width="300" height="300" alt="anthonyli avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">token-free-model-plugin</div>
+      <a class="rp-side-owner" href="https://github.com/anthonyli">anthonyli</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/anthonyli">anthonyli</a>
+        <span class="rp-sep">/</span><span class="rp-name">token-free-model-plugin</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">token-free-model-plugin · Token 自由｜在 Magpie 里接入本地模型和云端免费额度，额度用尽自动切换。</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>0</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="../tags/models">models</a><a class="rp-topic" href="../tags/server">server</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit rp-verif-skipped"><span class="i18n-zh">有高危信号没跑</span><span class="i18n-en">Skipped — high-risk signals</span></span><span class="rp-meta-bit">plugin</span><span class="rp-meta-bit">Apache-2.0</span><span class="rp-meta-bit">Created 2026-12-13</span></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/anthonyli/token-free-model-plugin">npm ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">downloads30d</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">downloads_month</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">forks</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">token-free-model-plugin · Magpie 供应商插件
+
+token-free-model（简称 TFM，Token 自由） 把本地模型和你有权使用的云端免费额度接入同一个 API。额度用尽时，网关会尝试下一个可用来源。插件在 Magpie 里显示为 token-free-model，负责读取本机网关的模型目录并转发对话。
+
+ 在 Magpie 里安装
+
+1. 从源码启动 TFM，启用至少一个来源。默认地址为 http://127.0.0.1:3426/v1。插件需要在同一台电脑上运行的网关允许本机免 Key。
+2. 打开 插件 → 发现，搜索 token-free-model。在 GitHub 非官方插件中找到 anthonyli/token-free-model-plugin，确认来源后安装。
+3. 在 已安装 → token-free-model 选择「连接本机 · 免 Key」。改过端口时，选「自定义本机地址 · 免 Key」并填写实际地址。
+4. 选择 token-free-model/auto 自动切换，或选一个具体模型。若目录中有 token-free-model/auto-local，可用它将路由限制在本机来源。
+
+如果搜索结果尚未刷新，在「添加插件」中粘贴 github:anthonyli/token-free-model-plugin，或使用 Magpie CLI。
+
+sh
+magpie plugin add github:anthonyli/token-free-model-plugin
+magpie plugin login token-free-model 1
+
+
+从主项目源码运行时，也可在「添加插件」中选择 plugins/token-free-model-plugin 文件夹，使用期间请保留该目录。已用 TFM 桌面端导入同名自定义供应商时，无需重复安装。
+
+ 使用范围
+
+无需向插件提供任何平台密钥。插件只连接本机回环地址。共享电脑和远程服务器请启用网关鉴权，改用 Magpie 自定义供应商。使用 auto 时，请求可能先后发给多家云端服务商。详情见插件隐私说明和网关隐私政策。
+
+插件原创代码采用 Apache License 2.0。Magpie 及各模型服务各有自己的许可和服务条款。</pre></section>
+
+<p class="rp-meta">Snapshot: 2027-01-02T19:47:34Z · Data license Apache-2.0 ·
+<a href="../data/repos/anthonyli__token-free-model-plugin.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=2591d797"></script>
+<script src="../assets/vendor/purify.min.js?v=2591d797"></script>
+<script src="../assets/vendor/qrcode.min.js?v=2591d797"></script>
+<script src="../assets/common.js?v=2591d797"></script>
+<script src="../assets/repo.js?v=2591d797"></script>
+</body>
+</html>

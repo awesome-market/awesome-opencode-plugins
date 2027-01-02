@@ -1,0 +1,327 @@
+# media-transcriber-dictate
+
+Dictation for terminal coding agents, transcribed on this machine. You speak,
+the text appears in your prompt, and nothing is sent until you press Enter.
+The audio never leaves the computer: it is decoded locally with
+[media-transcriber-core](https://github.com/raultov/media-transcriber-core),
+the same Whisper engine as
+[media-transcriber-mcp](https://github.com/raultov/media-transcriber-mcp).
+
+> **Status: early.** Checked on Ubuntu 26.04 with OpenCode 2.6.6; macOS and
+> Windows builds are published but not yet checked by hand. OpenCode comes
+> first; Claude Code follows with the same binary.
+
+## Why
+
+Claude Code's own dictation (`/voice`) streams the audio to Anthropic's
+servers, and only works when you sign in with a claude.ai account: not with
+an API key, Amazon Bedrock, Google Cloud or Microsoft Foundry. This tool
+works with any of them, offline.
+
+## Install
+
+Two pieces: `media-dictate`, the binary that records and transcribes, and
+the OpenCode plugin that drives it. Every method below installs the same
+pre-compiled binary, published on each
+[GitHub Release](https://github.com/raultov/media-transcriber-dictate/releases);
+a Rust toolchain is only needed for the Cargo and source routes. The npm
+package of the binary is a small wrapper whose `postinstall` fetches it for
+your platform from GitHub Releases. The plugin is a separate npm package,
+TypeScript only.
+
+> ⚠️ **Always use the scoped npm names** `@raultov/media-transcriber-dictate`
+> and `@raultov/opencode-media-dictate`: scoped names cannot be squatted by a
+> third party.
+
+### OpenCode in one command
+
+```bash
+npx @raultov/opencode-media-dictate
+```
+
+It installs `media-dictate` if it is missing (with Homebrew, trusting the
+formula first on Homebrew 7, else npm),
+downloads the `base` Whisper model if no model is installed, and adds the
+plugin to OpenCode with `opencode plugin add`. It shows and asks before each
+step; `--yes` skips the questions, and `npx @raultov/opencode-media-dictate
+remove` takes the plugin out again. Then press `Ctrl+X` `D` in OpenCode.
+
+### One-prompt install (any AI agent)
+
+Paste this into your coding agent (OpenCode, Claude Code, Codex CLI, ...):
+
+```
+Install media-dictate, local dictation for terminal coding agents, on this machine.
+
+1. Install the binary with the first method that works on this OS:
+   - Homebrew available (macOS/Linux): brew trust --formula raultov/tap/media-transcriber-dictate (Homebrew 7 and later; skip if `brew trust` does not exist), then brew install raultov/tap/media-transcriber-dictate
+   - Node.js >= 14 available (any OS): npm install -g @raultov/media-transcriber-dictate
+   - macOS/Linux fallback: curl --proto '=https' --tlsv1.2 -LsSf https://github.com/raultov/media-transcriber-dictate/releases/latest/download/media-transcriber-dictate-installer.sh | sh
+   - Windows fallback: powershell -ExecutionPolicy Bypass -c "irm https://github.com/raultov/media-transcriber-dictate/releases/latest/download/media-transcriber-dictate-installer.ps1 | iex"
+   Verify with: media-dictate --version (add the install directory to PATH if it is not found).
+2. Run media-dictate doctor. If it says the model is missing, run: media-dictate models download base
+3. If OpenCode is installed, run: opencode plugin add @raultov/opencode-media-dictate
+4. Report what you installed, and tell me to press Ctrl+X then D in OpenCode to dictate.
+```
+
+### macOS
+
+**1. Homebrew**, Apple Silicon and Intel:
+
+```bash
+brew trust --formula raultov/tap/media-transcriber-dictate   # once, on Homebrew 7 and later
+brew install raultov/tap/media-transcriber-dictate
+```
+
+Homebrew 7 only loads formulae from taps you trust; `brew trust raultov/tap`
+trusts the whole tap instead.
+
+**2. npm / npx** (Node.js >= 14):
+
+```bash
+npm install -g @raultov/media-transcriber-dictate   # installs the `media-dictate` command
+npx -y @raultov/media-transcriber-dictate doctor    # ...or run it once, nothing to install
+```
+
+**3. Shell installer**, into `~/.cargo/bin`:
+
+```bash
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/raultov/media-transcriber-dictate/releases/latest/download/media-transcriber-dictate-installer.sh | sh
+```
+
+**4. Cargo**: `cargo install media-transcriber-dictate --locked`.
+
+**5. Manual download**: the `aarch64-apple-darwin` or `x86_64-apple-darwin`
+`.tar.xz` archive from the
+[Releases](https://github.com/raultov/media-transcriber-dictate/releases)
+page.
+
+The first recording asks for access to the microphone for your terminal
+app (System Settings → Privacy & Security → Microphone).
+
+### Linux
+
+**1. npm / npx** (Node.js >= 14):
+
+```bash
+npm install -g @raultov/media-transcriber-dictate
+```
+
+**2. Shell installer**, into `~/.cargo/bin`:
+
+```bash
+curl --proto '=https' --tlsv1.2 -LsSf https://github.com/raultov/media-transcriber-dictate/releases/latest/download/media-transcriber-dictate-installer.sh | sh
+```
+
+**3. Homebrew (Linuxbrew)**: `brew trust --formula raultov/tap/media-transcriber-dictate`
+on Homebrew 7 and later, then `brew install raultov/tap/media-transcriber-dictate`.
+
+**4. Cargo**, which needs the ALSA headers to build (`sudo apt install
+libasound2-dev` on Debian and Ubuntu, `sudo dnf install alsa-lib-devel` on
+Fedora): `cargo install media-transcriber-dictate --locked`.
+
+**5. Manual download**: the `x86_64-unknown-linux-gnu` or
+`aarch64-unknown-linux-gnu` `.tar.xz` archive from the
+[Releases](https://github.com/raultov/media-transcriber-dictate/releases)
+page.
+
+The binaries need glibc >= 2.35 (Ubuntu 22.04+, Debian 12+, Fedora 36+) and
+the ALSA library, which every desktop distribution ships; PipeWire and
+PulseAudio work through it.
+
+### Windows
+
+**1. PowerShell installer**, into `%USERPROFILE%\.cargo\bin`:
+
+```powershell
+powershell -ExecutionPolicy Bypass -c "irm https://github.com/raultov/media-transcriber-dictate/releases/latest/download/media-transcriber-dictate-installer.ps1 | iex"
+```
+
+**2. npm / npx** (Node.js >= 14): `npm install -g @raultov/media-transcriber-dictate`.
+
+**3. Cargo**: `cargo install media-transcriber-dictate --locked`.
+
+**4. Manual download**: the `x86_64-pc-windows-msvc` `.zip` archive from the
+[Releases](https://github.com/raultov/media-transcriber-dictate/releases)
+page.
+
+The OpenCode plugin starts the `.exe` without a shell: prefer the PowerShell
+installer or Cargo there, which put a real `media-dictate.exe` on your PATH.
+
+### From source
+
+```bash
+git clone https://github.com/raultov/media-transcriber-dictate && cd media-transcriber-dictate
+cargo install --path . --locked
+```
+
+### Then
+
+```bash
+media-dictate doctor                  # is this machine ready to dictate?
+media-dictate models download base    # unless media-transcriber-mcp has it already
+media-dictate record --language es    # speak; Enter stops, Esc cancels
+```
+
+## Dictate
+
+```bash
+media-dictate record                          # language detected, model `base`
+media-dictate record -l en -m small --output json
+media-dictate record -d "USB Microphone" --seconds 10
+media-dictate devices list                    # `*` marks the system's default input
+```
+
+`record` records from the default input, or the one `--device` names by its
+name or id as `devices list` shows them, and writes the text to stdout. In
+a terminal, Enter stops and transcribes, and Esc or Ctrl+C cancel; when
+stdin is not a terminal, a line or the end of stdin stops. It also stops
+after `--seconds`, or at `--max-seconds` (120 by default, 600 at most),
+which is reported as a warning before the text. While it records, stderr
+says which input is open. The terminal is always restored, also when the
+recording is killed with `SIGTERM`, `SIGHUP` or `SIGINT`, which cancel it.
+
+The audio only lives in memory, converted to 16 kHz mono as it arrives, and
+is dropped after the transcription: no audio file is written. A bad option
+or a missing model fails before the microphone opens. If audio is lost or
+the input fails while recording, nothing is kept.
+
+On Linux the default input is ALSA's `default`, which PipeWire or
+PulseAudio route to the input chosen in the system settings. If that input
+disappears while recording, PipeWire moves the recording to another input
+without reporting it, so the recording goes on from there.
+
+## Models
+
+```bash
+media-dictate models list              # where each model is; `*` marks the one in use
+media-dictate models list --verify     # also checks every SHA-256
+media-dictate models download small    # base, small, medium, large-v3-turbo-q5_0, vad
+```
+
+Models are given by name or by path. Names are looked up in
+`~/.cache/media-transcriber-dictate/` and then, read-only, in
+`~/.cache/media-transcriber-mcp/`, where media-transcriber-mcp downloads
+them; the working directory is never searched. Silero VAD (`vad`) cuts the
+silence out when it is installed; `--no-vad` turns it off.
+
+`models download` is the only command that uses the network, and only
+through `curl`. If a copy with the right SHA-256 is already installed,
+media-transcriber-mcp's included, it downloads nothing. Otherwise it
+fetches the file from a fixed Hugging Face commit into this tool's cache,
+through a temporary file that only takes the model's name once its size and
+SHA-256 match. It never writes to media-transcriber-mcp's cache.
+
+## Settings
+
+`~/.config/media-transcriber-dictate/config.toml`, or the same under
+`$XDG_CONFIG_HOME`, on every platform. Arguments override it; what neither
+sets takes its default. No other settings file is read, so a repository
+cannot change how you dictate.
+
+```toml
+language = "es"                # or "auto"
+model = "small"                # or an absolute path to a GGML file
+device = "USB Microphone"      # name or id from `devices list`
+max_seconds = 120
+prompt = "Kafka, PostgreSQL, Kubernetes"   # vocabulary hint
+vad = true
+gpu = true
+```
+
+An unknown setting or a bad value is an error that names the file.
+
+## Doctor
+
+`media-dictate doctor` shows the version, the backend, the settings file,
+and the model, VAD model and input the settings select, with what to do
+about anything missing. `--mic-test` also records 3 s and measures the
+level; nothing is recorded without it. It exits 3 when the model is
+missing and 7 when there is no input, so a script can check.
+
+## Output and exit codes
+
+stdout only carries the result: the text, or one line of JSON with
+`--output json`; the JSON of a transcription holds the text, the language
+asked for, the duration, the model, the effective backend, the warnings and
+the timings. Status and warnings go to stderr. whisper.cpp's own
+diagnostics are silenced; `--native-logs` keeps them on stderr.
+
+| Code | Meaning |
+|---|---|
+| 0 | Done: text written |
+| 1 | Other failure, such as a failed download |
+| 2 | Command-line usage error |
+| 3 | The Whisper model is missing or cannot be loaded |
+| 4 | Invalid audio, option or setting |
+| 5 | Decoding failed |
+| 6 | No speech: nothing written, nothing to insert |
+| 7 | The microphone could not record, or audio was lost while it did |
+| 8 | Cancelled: nothing written |
+
+## Diagnostic: transcribe a WAV file
+
+```bash
+media-dictate transcribe clip.wav --language es
+media-dictate transcribe clip.wav --language en --output json
+```
+
+The file must be 16 kHz mono 16-bit PCM; anything else is refused with the
+ffmpeg command that converts it. `transcribe` ignores the settings file, so
+its result only depends on its arguments; it is hidden from `--help` and is
+not a stable interface.
+
+## OpenCode
+
+```bash
+opencode plugin add @raultov/opencode-media-dictate   # or: npx @raultov/opencode-media-dictate
+```
+
+The plugin ([`plugins/opencode`](plugins/opencode)) adds `<leader>d` to OpenCode: start
+recording, stop with `<leader>d` or Enter, cancel with Esc. The footer shows
+`● REC` once the microphone is open. The text is appended to the draft
+through OpenCode's external editor, with `media-dictate insert` standing in
+for the editor, so nothing is sent. The plugin runs `media-dictate serve`,
+which keeps the model loaded between dictations and speaks the JSON-lines
+protocol in [`docs/serve-protocol.md`](docs/serve-protocol.md).
+[`docs/opencode-compatibility.md`](docs/opencode-compatibility.md) explains
+the mechanism, the checked OpenCode versions and the known limitations.
+
+## Development
+
+The quality gates are `make check`: formatting, clippy with `-D warnings`,
+tests, docs, duplication at 0 % and a publish dry-run.
+
+`tests/equivalence.rs` checks that `media-dictate` writes exactly the text
+media-transcriber-mcp returns for the same audio, model and settings, with
+neither ffmpeg nor yt-dlp on `PATH`. It is ignored by default because it
+needs the MCP's reference corpus and a model:
+
+```bash
+MT_E2E_CORPUS=../e2e-corpus MT_E2E_MODEL=~/.cache/media-transcriber-mcp/ggml-base.bin \
+    cargo test --release --test equivalence -- --ignored
+```
+
+Locally this repository usually sits in a `media-transcriber/` Cargo
+workspace next to media-transcriber-core; see `AGENTS.md`.
+
+## Releasing
+
+The binary and the plugin are released apart:
+
+- **`vX.Y.Z`** runs `release.yml`. It checks the tag against `Cargo.toml` and
+  a dated `CHANGELOG.md` section (`preflight`), runs `make check` (`gates`),
+  then builds with [dist](https://github.com/axodotdev/cargo-dist) the
+  archives and the shell, PowerShell, npm and Homebrew installers for macOS,
+  Linux and Windows, publishes the GitHub Release,
+  `@raultov/media-transcriber-dictate` to npm and
+  `media-transcriber-dictate.rb` to `raultov/homebrew-tap`. It needs the
+  `NPM_TOKEN` and `HOMEBREW_TAP_TOKEN` repository secrets. crates.io is
+  published by hand: `cargo publish`.
+- **`opencode-vX.Y.Z`** runs `release-opencode.yml`: it checks the tag against
+  `plugins/opencode/package.json` and its `CHANGELOG.md`, typechecks, tests
+  and publishes `@raultov/opencode-media-dictate` to npm with provenance.
+
+## License
+
+MIT

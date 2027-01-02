@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ailnben/magpie-chat-plus · OpenCode Plugins</title>
+<meta name="description" content="Magpie「对话+」增强版对话页（基于 Magiczerowxy/magpie-chat）：支持对话撤回、撤销、换模型重试、分支、搜索与导出；独立端口与数据目录，可与原版共存。">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="keywords" content="magpie-chat-plus, ailnben, ailnben/magpie-chat-plus, opencode plugin, plugin rankings, npm downloads, star growth, 插件榜单, 星标增长, sessions, server">
+<meta name="author" content="awesome-market">
+<link rel="canonical" href="https://opencode-plugins.zhuikan.com/repos/ailnben__magpie-chat-plus">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta property="og:title" content="ailnben/magpie-chat-plus · OpenCode Plugins">
+<meta property="og:description" content="Magpie「对话+」增强版对话页（基于 Magiczerowxy/magpie-chat）：支持对话撤回、撤销、换模型重试、分支、搜索与导出；独立端口与数据目录，可与原版共存。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://opencode-plugins.zhuikan.com/repos/ailnben__magpie-chat-plus">
+<meta property="og:image" content="https://opencode-plugins.zhuikan.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e14" id="themeMeta">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧩</text></svg>">
+<script>
+(() => {
+  const t = localStorage.getItem('theme') ||
+    (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.dataset.theme = t;
+  document.getElementById('themeMeta').content = t === 'light' ? '#f6f8fa' : '#0a0e14';
+})();
+</script>
+<link rel="stylesheet" href="../assets/style.css?v=2591d797">
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?dd33260e5868eadddf0b42d47764d8cc";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "ailnben/magpie-chat-plus", "codeRepository": "https://github.com/AilnBen/magpie-chat-plus", "url": "https://opencode-plugins.zhuikan.com/repos/ailnben__magpie-chat-plus", "description": "Magpie「对话+」增强版对话页（基于 Magiczerowxy/magpie-chat）：支持对话撤回、撤销、换模型重试、分支、搜索与导出；独立端口与数据目录，可与原版共存。", "author": {"@type": "Organization", "name": "ailnben", "url": "https://github.com/AilnBen"}, "isAccessibleForFree": true, "additionalType": "OpenCode plugin", "dateCreated": "2026-12-20", "license": "https://spdx.org/licenses/MIT.html", "keywords": "sessions,server"}</script>
+</head>
+<body data-repo="ailnben/magpie-chat-plus" data-base="../">
+
+<a class="skip-link" href="#content" data-i18n="skip">跳到内容</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sparkFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" style="stop-color:var(--accent);stop-opacity:.28"/>
+      <stop offset="100%" style="stop-color:var(--accent);stop-opacity:0"/>
+    </linearGradient>
+    <linearGradient id="sparkStroke" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" style="stop-color:var(--text-dim)"/>
+      <stop offset="100%" style="stop-color:var(--accent)"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<header class="hero" data-enter>
+  <div class="hero-inner">
+    <div class="hero-brand">
+      <a href="../" class="brand-home" aria-label="OpenCode Plugins">
+              <svg class="radar-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <rect x="6" y="6" width="36" height="36" rx="9" stroke="url(#sparkStroke)" stroke-width="2.5"/>
+        <polyline points="13,32 21,24 27,28 35,16" stroke="url(#sparkStroke)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <circle cx="35" cy="16" r="3" style="fill:var(--accent)"/>
+      </svg>
+      </a>
+      <div>
+        <a href="../" class="brand-home"><h1>OpenCode <span class="grad-text">Plugins</span></h1></a>
+        <p class="hero-sub" id="repoCrumb"><a href="../" class="rp-back" data-i18n="rp.back">← 返回榜单</a></p>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <button id="langToggle" class="lang-btn" type="button" aria-label="Switch to English" data-i18n-aria="lang.aria" data-i18n-title="lang.aria">EN</button>
+      <button id="themeToggle" class="theme-btn" type="button" data-i18n-aria="theme.aria" data-i18n-title="theme.aria" aria-label="切换深浅色主题" title="切换主题">
+        <svg class="icon-sun" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0Zm0 12.25a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V13a.75.75 0 0 1 .75-.75ZM2.25 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h.75A.75.75 0 0 1 2.25 8Zm11.5 0a.75.75 0 0 1-.75.75h.75a.75.75 0 0 1 0 1.5h-.75a.75.75 0 0 1-.75-.75ZM3.757 3.757a.75.75 0 0 1 1.06 0l1.06 1.061a.75.75 0 1 1-1.06 1.06l-1.06-1.06a.75.75 0 0 1 0-1.061Zm7.426 7.426a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.061 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM3.757 12.243a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Zm7.426-7.426a.75.75 0 0 1 0-1.061l1.06 1.061a.75.75 0 0 1-1.06 0Z"/></svg>
+        <svg class="icon-moon" viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M9.598 1.591a.75.75 0 0 1 .786-.093 7 7 0 1 1-9.033 9.881a.75.75 0 0 1 .854-.915A5.501 5.501 0 1 0 9.506 1.5c.028 0 .056.03.092.091ZM8.03 3.03a7.001 7.001 0 0 0-4.4 10.32 7 7 0 0 0 8.73-8.73A7.01 7.01 0 0 0 8.03 3.03Z"/></svg>
+      </button>
+      <a class="gh-link" href="https://github.com/awesome-market/awesome-opencode-plugins" target="_blank" rel="noopener">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        GitHub
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" id="content">
+  <div id="repoContent" class="repo-page">
+<nav class="rp-crumb"><a href="../">Boards</a><span class="rp-crumb-sep">/</span>
+<span class="rp-crumb-cur">ailnben/magpie-chat-plus</span></nav>
+<div class="rp-top">
+  <aside class="rp-side">
+    <a href="ailnben__magpie-chat-plus"><img class="rp-side-av" src="https://github.com/AilnBen.png?s=300" width="300" height="300" alt="ailnben avatar"></a>
+    <div class="rp-side-body card">
+      <div class="rp-side-name">magpie-chat-plus</div>
+      <a class="rp-side-owner" href="https://github.com/AilnBen">ailnben</a>
+    </div>
+  </aside>
+  <div class="rp-main">
+    <div class="rp-main-head">
+      <h1 class="rp-htitle">
+        <a class="rp-owner" href="https://github.com/AilnBen">ailnben</a>
+        <span class="rp-sep">/</span><span class="rp-name">magpie-chat-plus</span>
+      </h1>
+      <div class="rp-head-chips"></div>
+    </div>
+    <p class="rp-desc">Magpie「对话+」增强版对话页（基于 Magiczerowxy/magpie-chat）：支持对话撤回、撤销、换模型重试、分支、搜索与导出；独立端口与数据目录，可与原版共存。</p>
+    <div class="rp-statrow"><span class="rp-stat" title="stars">★ <b>0</b></span></div>
+    <div class="rp-topics"><a class="rp-topic" href="../tags/sessions">sessions</a><a class="rp-topic" href="../tags/server">server</a></div>
+    <div class="rp-meta"><span class="rp-meta-bit rp-verif-skipped"><span class="i18n-zh">有高危信号没跑</span><span class="i18n-en">Skipped — high-risk signals</span></span><span class="rp-meta-bit">plugin</span><span class="rp-meta-bit">MIT</span><span class="rp-meta-bit">Created 2026-12-20</span></div>
+    <div class="rp-foot-row"><div class="rp-same"></div>
+      <div class="rp-actions"><a class="rp-btn" href="https://github.com/AilnBen/magpie-chat-plus">npm ↗</a></div></div>
+  </div>
+</div>
+<section class="rp-panel card"><div class="rp-metric-grid"><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">日增长</div></div><div class="rp-metric"><div class="rp-metric-num up">+0</div><div class="rp-metric-label">周增长</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">stars</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">downloads30d</div></div><div class="rp-metric"><div class="rp-metric-num">–</div><div class="rp-metric-label">downloads_month</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">watchers</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">prs</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">issues</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">releases</div></div><div class="rp-metric"><div class="rp-metric-num">0</div><div class="rp-metric-label">forks</div></div></div>
+<h3 class="rp-ph">README</h3><pre class="rp-pre rp-readme">magpie-chat-plus（「对话+」）
+
+ 来源与声明 / Attribution &amp; Notice
+ - 本项目基于 Magic_zero（Magiczerowxy） 的开源项目 Magiczerowxy/magpie-chat（0.1.22，MIT License）二次修改而来，对应的原 GitHub Fork 仓库保留在 AilnBen/magpie-chat。
+ - 本仓库绝无任何盗取或冒领原项目代码的意图。由于 Magpie 插件市场（「插件 → 发现」）的抓取规则会自动过滤 GitHub Fork 仓库，为了能将修订后的增强功能上架到 Magpie 插件市场方便搜索和安装，才另建此独立非 Fork 仓库（保留完整原提交历史与 MIT 许可证）。如原作者有任何异议或希望合并回上游，欢迎随时联系处理。
+ - AI 辅助说明：本仓库在原版基础上新增的全部功能改进、Bug 修复、文档与测试用例，均由 AI（Antigravity / Gemini） 在仓库维护者确认方案后协助完成。
+
+A chat page (Chat+ / 「对话+」) in magpie&#x27;s window. Talk to magpie&#x27;s own models with your MCP servers, instructions and skills, with images and LaTeX, without starting an agent — enhanced with conversation recall, undo, regenerate, branching, search, and export.
+
+- 与原版完全共存：使用独立插件 ID（magpie-chat-plus）、独立侧栏标签（Chat+ / 对话+）、独立端口（默认 3478）及独立数据目录（~/.config/magpie/magpie-chat-plus/），可与官方社区版 Chat 同时启用、互不干扰。
+
+ Install / 安装
+
+在 Magpie 的 插件 → 发现 中搜索 magpie-chat-plus 或 chat 直接安装，或使用命令：
+
+sh
+magpie plugin add AilnBen/magpie-chat-plus
+
+
+安装后侧栏「插件」下会出现 Chat+（对话+、對話+、チャット+）。
+
+ Enhancements over upstream / 相对原版的新增改进
+
+ 1. 对话撤回与消息流控制
+- 撤回并重新编辑（Recall）：每条用户消息均提供「撤回」按钮，撤回该条消息及后续轮次，并将原文字与附件自动回填到底部输入框以便修改重发；在空输入框按 ↑ 键可一键撤回最近一条用户消息。
+- 生成中「停止并撤回」：模型正在回复时，输入栏底部出现「停止并撤回」按钮（或按 Ctrl+Shift+Backspace），一键中止生成并将刚发出的消息回填到输入框。
+- 删除回复与重发：每条助手回复支持「删回复」；删除后如果最后一条是用户消息，会自动出现「重发」按钮。
+- 防误触撤销（Undo）：撤回消息、删除回复或删除左侧历史对话后，底部提示栏会弹出「撤销」按钮（也可按 Alt+Z 快捷恢复），可完整恢复原消息内容、附件、置顶状态与原有排序。
+- 重新生成 / 换模型重试（Regenerate）：每条助手回复（包括失败或被中止的回复）均支持点击「重试」，使用当前所选模型和思考强度重新生成该轮回复，且同样支持撤销回退。
+- 任意节点派生新对话（Fork / 分支）：在任意一条用户或助手消息点击「分支」，即可保留至此处的上下文并创建一个独立的新对话，不影响原对话记录。
+
+ 2. 日常易用性增强
+- 代码块与用户消息一键复制：每个折叠代码块头部新增「复制」按钮（不触发折叠）；用户消息同样支持一键复制。
+- 对话搜索 &amp; 模型弹窗搜索：左侧历史对话顶部新增搜索框（按标题、预览、模型名实时筛选）；模型选择弹窗新增顶部搜索框，输入关键词后按 Enter 可快速选中第一项。
+- 对话导出（Markdown / JSON）：输入栏左下角新增导出菜单，支持「复制为 Markdown」「下载 .md」「下载 .json」，并可勾选是否包含思考过程与 MCP 工具调用详情。
+- 轮数与 Token 统计 + 会话模型记忆：输入框左下角显示当前对话轮数与累计 token（悬停查看输入/输出明细）；设置栏新增「切换对话记住模型」开关，打开历史对话时自动切回该对话上次使用的模型与思考强度。
+- 回到底部按钮 &amp; 快捷键：向上翻阅长对话时右下角浮现「回到底部」按钮；内置 Alt+N（新建）、Alt+K（搜索对话）、Alt+B（收起/展开左侧栏）、Alt+,（收起/展开设置栏）、Alt+Z（撤销）、Ctrl+Shift+Backspace（停止并撤回）、空输入框 ↑（撤回上条）等快捷键，并在设置栏底部提供速查列表。
+
+ 3. 原版隐性问题修复
+- 修复「使用系统提示词」开关未持久化与未生效问题：lib/server.mjs 的 DEFAULTS / cleanSettings() 现已正确保留 systemEnabled，且 /api/chat 会优先遵循请求中携带的 system / systemEnabled。
+- 修复纯图片/纯附件消息历史丢失：前端组装多轮 history 时不再过滤掉没有文字但包含附件的用户消息；纯附件首轮也会自动生成合理标题与列表预览。
+- 修复 bootRetry 重复绑定事件：避免服务启动较慢触发重试时重复注册 UI 事件监听器。
+
+!Chat inside magpie&#x27;s window
+
+ What it does
+
+- magpie&#x27;s models. The list comes from the gateway&#x27;s /v1/models. Models with reasoning levels get an effort picker. Each model shows its brand icon (OpenAI, Claude, Gemini, DeepSeek, Qwen, Kimi, GLM, MiniMax and more) in the picker and next to its name in the transcript. The icons come from @lobehub/icons (MIT); see chat/icons/models/NOTICE.
+- magpie&#x27;s library. Tick instructions and skills from ~/.config/magpie/library/ (folded into the system prompt), and MCP servers from library.json (their tools run as real tool_calls, at most 8 rounds, Streamable HTTP and stdio).
+- Images and files. Pic</pre></section>
+
+<p class="rp-meta">Snapshot: 2027-01-02T19:47:34Z · Data license Apache-2.0 ·
+<a href="../data/repos/ailnben__magpie-chat-plus.json">JSON</a></p></div>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p id="footStats" class="foot-stats"></p>
+    <p data-i18n="foot.line1">数据来源：GitHub API 独立采集 · 榜单由快照差值计算 · 仅供参考，不构成投资建议</p>
+    <p class="footer-sub" data-i18n="foot.line2">新榜 / 总榜为本站跟踪仓库范围内排名 · 增速 = 增长量 ÷ 窗口起点 Star 基数</p>
+  </div>
+</footer>
+
+<script src="../assets/vendor/marked.min.js?v=2591d797"></script>
+<script src="../assets/vendor/purify.min.js?v=2591d797"></script>
+<script src="../assets/vendor/qrcode.min.js?v=2591d797"></script>
+<script src="../assets/common.js?v=2591d797"></script>
+<script src="../assets/repo.js?v=2591d797"></script>
+</body>
+</html>
