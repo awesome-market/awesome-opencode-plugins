@@ -27,8 +27,8 @@
 | [**tuist/tuist**](https://github.com/tuist/tuist) | 5,900 | Run OpenCode's coding tools in Tuist sandboxes on Linux and macOS |
 | [**@plfavreau/opencode-dcp**](https://github.com/Opencode-DCP/opencode-dynamic-context-pruning) | 4,648 | Temporary build of @tarquinen/opencode-dcp 3.2.0 with the restart cache fix… |
 | [**tarquinen/opencode-dynamic-context-pruning**](https://github.com/Tarquinen/opencode-dynamic-context-pruning) | 4,639 | OpenCode plugin that optimizes token usage by pruning obsolete tool outputs… |
-| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 2,661 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
-| [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,557 | oh-my-agent hook bridge for OpenCode and Kilo Code |
+| [**jazzenchen/agent-hud-open**](https://github.com/jazzenchen/agent-hud-open) | 2,700 | A HUD for Claude Code, Codex and 16 more coding agents. Know your quotas,… |
+| [**npm/oh-my-agent-opencode**](https://github.com/first-fluke/oh-my-agent) | 1,558 | oh-my-agent hook bridge for OpenCode and Kilo Code |
 | [**@kimaki/plugin-grok-bot**](https://github.com/remorses/kimaki) | 1,474 | OpenCode V2 plugin that adds Grok Bot as a provider: every bot is a model,… |
 | [**@kimaki/plugin-fallback**](https://github.com/remorses/kimaki) | 1,473 | OpenCode V2 plugin that switches account or model per session on rate limit,… |
 | [**hg552/magpie-armor**](https://github.com/hg552/magpie-armor) | 926 | Armor: prompt-hardening, refusal retry and optional best-of-N selection for… |
